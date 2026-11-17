@@ -59,6 +59,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 - Serving as a teaching assistant for [Programming and Data Structures in the 2026 JOHN Class](https://github.com/SJTUJohnClass) at Zhiyuan College. I'm responsible for [Gitlite, a lightweight Git learning project](https://github.com/SJTUJohnClass/gitlite), and teach [divide and conquer algorithms and sorting](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf) and [search algorithms](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx).
 - Developing and customizing templates for an academic scheduling system. This project is not yet open source; feel free to email me about it.
 - Developing [Shizi](https://github.com/serendipitylin0731/everything_to_text), an Android and browser tool for recognizing Chinese and English text from photos or selected images, editing the results, and exporting Markdown, Word, or PDF.
+- Developing [ReDoc](https://github.com/serendipitylin0731/ReDoc), a local-first workspace for course materials and traceable notes, with previews, source-linked excerpts, text recognition, and export. An entry in the 2026 Qoder College Creativity Competition.
 
 ### 🚀 Completed projects
 

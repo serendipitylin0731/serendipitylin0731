@@ -59,6 +59,7 @@
 - 担任 **2026 级致远学院 [JOHN 班程序设计与数据结构](https://github.com/SJTUJohnClass) 助教**，负责 [Gitlite：轻量级 Git 学习项目](https://github.com/SJTUJohnClass/gitlite)，并讲解[分治算法与排序](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf)、[搜索算法](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx)
 - 开发和定制教务排课系统模板；项目暂未开源，欢迎通过邮件交流
 - 开发 [拾字](https://github.com/serendipitylin0731/everything_to_text)：面向安卓和浏览器的图片文字识别工具；支持拍照或批量选图、本地中英文识别、编辑整理，并导出 Markdown、Word 或 PDF
+- 开发 [ReDoc](https://github.com/serendipitylin0731/ReDoc)：本地优先的课程资料与可追溯笔记工作台，支持资料预览、摘录回跳、文字识别与笔记导出；2026 Qoder 高校创造力大赛参赛作品
 
 ### 🚀 已结项
 
