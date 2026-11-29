@@ -59,7 +59,7 @@
 - 担任 **2026 级致远学院 [JOHN 班程序设计与数据结构](https://github.com/SJTUJohnClass) 助教**，负责 [Gitlite：轻量级 Git 学习项目](https://github.com/SJTUJohnClass/gitlite)，并讲解[分治算法与排序](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf)、[搜索算法](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx)
 - 开发和定制教务排课系统模板；项目暂未开源，欢迎通过邮件交流
 - 开发 [拾字](https://github.com/serendipitylin0731/everything_to_text)：面向安卓和浏览器的图片文字识别工具；支持拍照或批量选图、本地中英文识别、编辑整理，并导出 Markdown、Word 或 PDF
-- 开发 [ReDoc](https://github.com/serendipitylin0731/ReDoc)：本地优先的课程资料与可追溯笔记工作台，支持资料预览、摘录回跳、文字识别与笔记导出；2026 Qoder 高校创造力大赛参赛作品
+- 开发 [知页 · 课程助教](https://github.com/serendipitylin0731/TA_agent)：面向交大师生的网页课程助教原型，支持教师建课与管理资料、学生课程内检索和带来源问答；上海交通大学“交我创”智能体大赛参赛项目
 
 ### 🚀 已结项
 
@@ -80,7 +80,7 @@
 | --- | --- |
 | 🚄 [轨迹 · 铁路出行规划](https://github.com/serendipitylin0731/ticket_planner_realease) | 独立开发的 Web 与 Android 铁路出行规划工具；支持多组出发、到达及有序途径站，按日期查询 12306 实际车次，规划直达或最多 3 次换乘；结果分直达和中转展示，社区静态时刻表仅辅助搜索 |
 | 🧭 [“3820”知识助手与战略推演平台](https://github.com/serendipitylin0731/3820_agent) | 获中国教育技术协会“AI+教育”创新应用技能大赛二等奖，辅助《习近平新时代中国特色社会主义思想概论》课程教学；围绕福州“3820”战略工程，提供有来源的问答、指标查询与空间分析，并且允许直接检索现有资料 |
-| 📖 [知页 TA Agent](https://github.com/serendipitylin0731/TA_agent) | 面向初高中师生的教材知识库与智能问答系统；接入 113 册教材，支持带教材与 PDF 页码来源的问答、原文检索和双页阅读 |
+| 📖 [ReDoc](https://github.com/serendipitylin0731/ReDoc) | 本地优先的课程资料与可追溯笔记工作台，支持资料预览、摘录回跳、文字识别与笔记导出；2026 Qoder 高校创造力大赛参赛作品 |
 | 🏫 [教师出勤与工资统计程序](https://github.com/serendipitylin0731/Salary_Computing) | 基于 Tkinter 的本地桌面工具，为书生中学批量导入班级坐班统计表；自动核对节数、标记异常数据并辅助修正教师姓名，校验后预览津贴明细并导出 Excel 工资表 |
 | 🏎️ [极速仓库](https://github.com/serendipitylin0731/QQspeed_gaming) | QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图池筛选与随机转盘、赛事计分台和战绩存档；数据在本地保存，可导出备份 |
 | 🖥️ [Hello! Codex](https://github.com/serendipitylin0731/Hello-Codex) | 独立开发的 Windows Codex 额度启动器；通过本机 App Server 展示五小时额度与重置时间，按可配置的每日启用时段自动发送任务，也支持确认后手动发送；具备托盘后台运行、开机启动和同一额度窗口防重复 |
