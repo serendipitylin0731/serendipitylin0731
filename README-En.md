@@ -60,6 +60,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 - Developing and customizing templates for an academic scheduling system. This project is not yet open source; feel free to email me about it.
 - Developing [Shizi](https://github.com/serendipitylin0731/everything_to_text), an Android and browser tool for recognizing Chinese and English text from photos or selected images, editing the results, and exporting Markdown, Word, or PDF.
 - Developing [Zhiye · Course TA](https://github.com/serendipitylin0731/TA_agent), a web-based course assistant prototype for SJTU teachers and students, with course and material management, course search, and answers linked to source materials. An entry in SJTU’s “Jiao Wo Chuang” agent competition.
+- Developing [APK Preview](https://github.com/serendipitylin0731/apk_server): A VS Code extension for installing, running, and interacting with APKs. It prepares a local Android environment and supports local or URL packages, phone and tablet layouts, and click, drag, and navigation controls.
 
 ### 🚀 Completed projects
 

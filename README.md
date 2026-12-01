@@ -60,6 +60,7 @@
 - 开发和定制教务排课系统模板；项目暂未开源，欢迎通过邮件交流
 - 开发 [拾字](https://github.com/serendipitylin0731/everything_to_text)：面向安卓和浏览器的图片文字识别工具；支持拍照或批量选图、本地中英文识别、编辑整理，并导出 Markdown、Word 或 PDF
 - 开发 [知页 · 课程助教](https://github.com/serendipitylin0731/TA_agent)：面向交大师生的网页课程助教原型，支持教师建课与管理资料、学生课程内检索和带来源问答；上海交通大学“交我创”智能体大赛参赛项目
+- 开发 [APK Preview](https://github.com/serendipitylin0731/apk_server)：在 VS Code 中安装、运行和操作 APK 的预览插件，自动准备本地 Android 环境，支持本地或 URL 安装包、手机与平板布局切换，以及点击、拖动和导航操作
 
 ### 🚀 已结项
 
