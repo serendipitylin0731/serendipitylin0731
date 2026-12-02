@@ -58,7 +58,7 @@
 
 - 担任 **2026 级致远学院 [JOHN 班程序设计与数据结构](https://github.com/SJTUJohnClass) 助教**，负责 [Gitlite：轻量级 Git 学习项目](https://github.com/SJTUJohnClass/gitlite)，并讲解[分治算法与排序](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf)、[搜索算法](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx)
 - 开发和定制教务排课系统模板；项目暂未开源，欢迎通过邮件交流
-- 开发 [Canvas Helper for SJTU（交大 Canvas 助手）](https://github.com/serendipitylin0731/Canvas_helper_for_SJTU)
+- 开发 [Canvas Helper for SJTU（交大 Canvas 助手）](https://github.com/serendipitylin0731/Canvas_helper_for_SJTU)：面向交大学生的 Android、网页与 Windows 客户端，整合 Canvas 课程待办、教务课表与成绩，支持课程资料预览、课堂录播、作业提交、截止提醒和课程 AI 助教
 - 开发 [知页 · 课程助教](https://github.com/serendipitylin0731/TA_agent)：面向交大师生的网页课程助教原型，支持教师建课与管理资料、学生课程内检索和带来源问答；上海交通大学“交我创”智能体大赛参赛项目
 - 开发 [APK Preview](https://github.com/serendipitylin0731/apk_server)：在 VS Code 中安装、运行和操作 APK 的预览插件，自动准备本地 Android 环境，支持本地或 URL 安装包、手机与平板布局切换，以及点击、拖动和导航操作
 
