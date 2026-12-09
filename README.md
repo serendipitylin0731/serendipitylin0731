@@ -79,7 +79,7 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| 🚄 [轨迹 · 铁路出行规划](https://github.com/serendipitylin0731/ticket_planner_realease) | 独立开发的 Web 与 Android 铁路出行规划工具；支持多组出发、到达及有序途径站，按日期查询 12306 实际车次，规划直达或最多 3 次换乘；结果分直达和中转展示，社区静态时刻表仅辅助搜索 |
+| 🚄 [轨迹 · 铁路出行规划](https://github.com/serendipitylin0731/better_ticket_planner_for_12306) | 独立开发的 Web 与 Android 铁路出行规划工具；支持多组出发、到达及有序途径站，按日期查询 12306 实际车次，规划直达或最多 3 次换乘；结果分直达和中转展示，社区静态时刻表仅辅助搜索 |
 | 🧭 [“3820”知识助手与战略推演平台](https://github.com/serendipitylin0731/3820_agent) | 获中国教育技术协会“AI+教育”创新应用技能大赛二等奖，辅助《习近平新时代中国特色社会主义思想概论》课程教学；围绕福州“3820”战略工程，提供有来源的问答、指标查询与空间分析，并且允许直接检索现有资料 |
 | 📖 [ReDoc](https://github.com/serendipitylin0731/ReDoc) | 本地优先的课程资料与可追溯笔记工作台，支持资料预览、摘录回跳、文字识别与笔记导出；2026 Qoder 高校创造力大赛参赛作品 |
 | 🏫 [教师出勤与工资统计程序](https://github.com/serendipitylin0731/Salary_Computing) | 基于 Tkinter 的本地桌面工具，为书生中学批量导入班级坐班统计表；自动核对节数、标记异常数据并辅助修正教师姓名，校验后预览津贴明细并导出 Excel 工资表 |
