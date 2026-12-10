@@ -56,9 +56,10 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 ### 🏫 Current projects
 
+- Developing [YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming), a team management site for QQ Speed Mobile with roster approvals, random track draws, weekly challenge voting and rankings, match scoring, and PNG race reports.
+- Developing [YingPet Studio](https://github.com/serendipitylin0731/desktop_pet), a Windows studio that turns portraits into animated chibi desktop pets. Create action frames and outfit transitions, preview them on a timeline, and manage the pet from the system tray.
 - Serving as a teaching assistant for [Programming and Data Structures in the 2026 JOHN Class](https://github.com/SJTUJohnClass) at Zhiyuan College. I'm responsible for [Gitlite, a lightweight Git learning project](https://github.com/SJTUJohnClass/gitlite), and teach [divide and conquer algorithms and sorting](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf) and [search algorithms](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx).
 - Developing and customizing templates for an academic scheduling system. This project is not yet open source; feel free to email me about it.
-- Developing [Canvas Helper for SJTU](https://github.com/serendipitylin0731/Canvas_helper_for_SJTU): An Android, web, and Windows client for SJTU students, combining Canvas tasks with academic timetables and grades. It supports material previews, lecture recordings, assignment submission, deadline reminders, and a course AI assistant.
 - Developing [Sunson Online Judge](https://github.com/serendipitylin0731/Sunson_Online_Judge): A LAN-based Python 3 online judge for IT teaching, with problem banks, classroom practice, assignments, contests, class and user management, test-case judging, and an offline teacher-side problem inspector.
 - Developing [APK Preview](https://github.com/serendipitylin0731/apk_server): A VS Code extension for installing, running, and interacting with APKs. It prepares a local Android environment and supports local or URL packages, phone and tablet layouts, and click, drag, and navigation controls.
 
