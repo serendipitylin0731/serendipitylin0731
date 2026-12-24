@@ -56,11 +56,10 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 ### 🏫 Current projects
 
-- Developing [YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming), a team management site for QQ Speed Mobile with roster approvals, random track draws, weekly challenge voting and rankings, match scoring, and PNG race reports.
-- Developing [YingPet Studio](https://github.com/serendipitylin0731/desktop_pet), a Windows studio that turns portraits into animated chibi desktop pets. Create action frames and outfit transitions, preview them on a timeline, and manage the pet from the system tray.
+- Developing [SJTU Canvas Yearly Report](https://github.com/serendipitylin0731/Canvas_Yearly_Report). An offline seven-page report generated from annual Canvas records. Follow a campus route through courses, assignments, and study time, then unlock a yearly avatar and export a keepsake card.
+- Developing [Zhu Le Ge Zhu](https://github.com/serendipitylin0731/yanglegeyang). An offline Android tile-matching game with randomized layouts, saved progress, and customizable tiles. Clearing a round lets players choose a sheep for their pasture.
 - Serving as a teaching assistant for [Programming and Data Structures in the 2026 JOHN Class](https://github.com/SJTUJohnClass) at Zhiyuan College. I'm responsible for [Gitlite, a lightweight Git learning project](https://github.com/SJTUJohnClass/gitlite), and teach [divide and conquer algorithms and sorting](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf) and [search algorithms](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx).
 - Developing and customizing templates for an academic scheduling system. This project is not yet open source; feel free to email me about it.
-- Developing [Sunson Online Judge](https://github.com/serendipitylin0731/Sunson_Online_Judge): A LAN-based Python 3 online judge for IT teaching, with problem banks, classroom practice, assignments, contests, class and user management, test-case judging, and an offline teacher-side problem inspector.
 - Developing [APK Preview](https://github.com/serendipitylin0731/apk_server): A VS Code extension for installing, running, and interacting with APKs. It prepares a local Android environment and supports local or URL packages, phone and tablet layouts, and click, drag, and navigation controls.
 
 ### 🚀 Completed projects
@@ -90,6 +89,9 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 | 📷 [Shizi](https://github.com/serendipitylin0731/everything_to_text) | An Android and browser tool for recognizing Chinese and English text from photos or selected images, editing the results, and exporting Markdown, Word, or PDF. |
 | 📖 [Zhiye · Course TA](https://github.com/serendipitylin0731/TA_agent) | A web-based course assistant prototype for SJTU teachers and students, with course and material management, course search, and answers linked to source materials. An entry in SJTU’s “Jiao Wo Chuang” agent competition. |
 | 🎙️ [EvidenceFlow](https://github.com/serendipitylin0731/meeting_listener) | A meeting recording and AI minutes tool with audio upload, live capture, transcript correction, meeting Q&A, read-only sharing, and Word or Markdown export. An entry in Alipay PAYATHON 2026. |
+| 🏎️ [YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming) | A team management site for QQ Speed Mobile with roster approvals, random track draws, weekly challenge voting and rankings, match scoring, and PNG race reports. |
+| 🖥️ [YingPet Studio](https://github.com/serendipitylin0731/desktop_pet) | A Windows studio that turns portraits into animated chibi desktop pets. Create action frames and outfit transitions, preview them on a timeline, and manage the pet from the system tray. |
+| 🧪 [Sunson Online Judge](https://github.com/serendipitylin0731/Sunson_Online_Judge) | A LAN-based Python 3 online judge for IT teaching, with problem banks, classroom practice, assignments, contests, class and user management, test-case judging, and an offline teacher-side problem inspector. |
 
 ### 📚 Shared resources
 

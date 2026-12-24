@@ -56,11 +56,10 @@
 
 ### 🏫 近期项目
 
-- 开发 [云曦车队 · YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming)，QQ 飞车手游车队的管理网站，支持队伍编制和入队审核、赛道筛选抽图、周作业投票和排行榜，以及赛事计分与 PNG 战报导出。
-- 开发 [宠映工坊](https://github.com/serendipitylin0731/desktop_pet)，Windows 桌宠工作台，可从人物照片生成 Q 版立绘，制作动作和换装帧，在时间轴预览后部署到桌面。支持随机动作和托盘控制。
+- 开发 [一路向上 · Canvas 年度学习报告](https://github.com/serendipitylin0731/Canvas_Yearly_Report)，从 Canvas 年度记录生成可离线浏览的七页报告，沿校园路线回顾课程、作业与学习时光，并解锁年度形象与可导出的纪念卡。
+- 开发 [猪了个猪](https://github.com/serendipitylin0731/yanglegeyang)，安卓离线叠牌三消游戏，支持随机牌阵、续玩和砖块搭配。通关后可挑选一只小羊带回牧场。
 - 担任 **2026 级致远学院 [JOHN 班程序设计与数据结构](https://github.com/SJTUJohnClass) 助教**，负责 [Gitlite：轻量级 Git 学习项目](https://github.com/SJTUJohnClass/gitlite)，并讲解[分治算法与排序](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf)、[搜索算法](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx)
 - 开发和定制教务排课系统模板；项目暂未开源，欢迎通过邮件交流
-- 开发 [Sunson Online Judge · 星火 OJ](https://github.com/serendipitylin0731/Sunson_Online_Judge)：用于信息技术教学的局域网 Python 3 在线评测平台，支持题库、课堂练习、作业与竞赛，提供班级和用户管理、测试点评测及教师端离线验题
 - 开发 [APK Preview](https://github.com/serendipitylin0731/apk_server)：在 VS Code 中安装、运行和操作 APK 的预览插件，自动准备本地 Android 环境，支持本地或 URL 安装包、手机与平板布局切换，以及点击、拖动和导航操作
 
 ### 🚀 已结项
@@ -90,6 +89,9 @@
 | 📷 [拾字](https://github.com/serendipitylin0731/everything_to_text) | 面向安卓和浏览器的图片文字识别工具；支持拍照或批量选图、本地中英文识别、编辑整理，并导出 Markdown、Word 或 PDF |
 | 📖 [知页 · 课程助教](https://github.com/serendipitylin0731/TA_agent) | 面向交大师生的网页课程助教原型，支持教师建课与管理资料、学生课程内检索和带来源问答；上海交通大学“交我创”智能体大赛参赛项目 |
 | 🎙️ [EvidenceFlow · 会议记录](https://github.com/serendipitylin0731/meeting_listener) | 会议录音与 AI 纪要工具，支持录音上传、实时录入、转写校对、会议问答、只读分享及 Word / Markdown 导出；支付宝 PAYATHON 2026 年度黑客松参赛作品 |
+| 🏎️ [云曦车队 · YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming) | QQ 飞车手游车队的管理网站，支持队伍编制和入队审核、赛道筛选抽图、周作业投票和排行榜，以及赛事计分与 PNG 战报导出。 |
+| 🖥️ [宠映工坊](https://github.com/serendipitylin0731/desktop_pet) | Windows 桌宠工作台，可从人物照片生成 Q 版立绘，制作动作和换装帧，在时间轴预览后部署到桌面。支持随机动作和托盘控制。 |
+| 🧪 [Sunson Online Judge · 星火 OJ](https://github.com/serendipitylin0731/Sunson_Online_Judge) | 用于信息技术教学的局域网 Python 3 在线评测平台，支持题库、课堂练习、作业与竞赛，提供班级和用户管理、测试点评测及教师端离线验题 |
 
 ### 📚 资料分享
 
