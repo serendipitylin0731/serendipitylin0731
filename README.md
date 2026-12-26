@@ -1,4 +1,4 @@
-<p align="right"><a name="profile"></a><a href="https://serendipitylin0731.github.io/">网页版主页 ↗</a> &nbsp;·&nbsp; <a href="mailto:serendipity_lin@sjtu.edu.cn">给我写信</a> &nbsp;·&nbsp; <strong>简体中文</strong> · <a href="./README-En.md">English</a></p>
+<p align="right"><a id="profile" name="user-content-profile"></a><a href="https://serendipitylin0731.github.io/">网页版主页 ↗</a> &nbsp;·&nbsp; <a href="mailto:serendipity_lin@sjtu.edu.cn">给我写信</a> &nbsp;·&nbsp; <strong>简体中文</strong> · <a href="./README-En.md">English</a></p>
 
 <p align="center">
   <a href="https://serendipitylin0731.github.io/">
@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="#about">关于我</a> &nbsp;·&nbsp; <a href="#journey">经历与获奖</a> &nbsp;·&nbsp; <a href="#projects">项目</a> &nbsp;·&nbsp; <a href="#beyond">代码之外</a> &nbsp;·&nbsp; <a href="#contact">联系我</a>
+  <a href="#user-content-about">关于我</a> &nbsp;·&nbsp; <a href="#user-content-journey">经历与获奖</a> &nbsp;·&nbsp; <a href="#user-content-projects">项目</a> &nbsp;·&nbsp; <a href="#user-content-beyond">代码之外</a> &nbsp;·&nbsp; <a href="#user-content-contact">联系我</a>
 </p>
 
-<a name="about"></a>
+<a id="about" name="user-content-about"></a>
 
 ## 01 · 关于我
 
@@ -25,7 +25,7 @@
 
 平时对于有趣的思维问题、数学或编程问题比较感兴趣，常常自行钻研，欢迎一起分享探讨！
 
-<a name="journey"></a>
+<a id="journey" name="user-content-journey"></a>
 
 ## 02 · 学习经历与竞赛获奖
 
@@ -61,12 +61,12 @@
 
 <img src="./assets/starlight.svg" width="100%" alt="" />
 
-<a name="projects"></a>
+<a id="projects" name="user-content-projects"></a>
 
 ## 03 · 我的项目
 
 <p align="center">
-  <a href="#current">近期项目</a> &nbsp;·&nbsp; <a href="#extensions">插件</a> &nbsp;·&nbsp; <a href="#software">软件</a> &nbsp;·&nbsp; <a href="#resources">资料</a> &nbsp;·&nbsp; <a href="#tools">工具</a>
+  <a href="#user-content-current">近期项目</a> &nbsp;·&nbsp; <a href="#user-content-extensions">插件</a> &nbsp;·&nbsp; <a href="#user-content-software">软件</a> &nbsp;·&nbsp; <a href="#user-content-resources">资料</a> &nbsp;·&nbsp; <a href="#user-content-tools">工具</a>
 </p>
 
 ### 精选项目
@@ -130,7 +130,7 @@
 </table>
 </div>
 
-<a name="current"></a>
+<a id="current" name="user-content-current"></a>
 
 ### 近期项目
 
@@ -149,7 +149,7 @@
 **教务排课**<br />
 开发和定制教务排课系统模板。项目暂未开源，欢迎通过邮件交流。
 
-<a name="extensions"></a>
+<a id="extensions" name="user-content-extensions"></a>
 
 ### VS Code 插件
 
@@ -165,7 +165,7 @@
 **CP Tester · VS Code 算法测评插件** · [Linux](https://github.com/serendipitylin0731/CP_Tester_Linux) / [Windows](https://github.com/serendipitylin0731/CP_Tester_Windows)<br />
 独立开发的 VS Code 本地测评插件，支持 C、C++、Python。可手动添加用例或批量导入 `.in` / `.out` 数据，设置时间与内存限制，并查看每个测试点的结果、耗时和内存占用（奶龙狂喜 bushi）。
 
-<a name="software"></a>
+<a id="software" name="user-content-software"></a>
 
 ### 软件
 
@@ -213,7 +213,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 > 我也会不定期更新这些插件和软件，修复问题、改进功能。
 
-<a name="resources"></a>
+<a id="resources" name="user-content-resources"></a>
 
 ### 资料分享
 
@@ -244,7 +244,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 [Documents 仓库](https://github.com/serendipitylin0731/Documents)收录我的报告演示文档、演示海报、研究相关文章和高中学习资料，欢迎参考。
 
-<a name="tools"></a>
+<a id="tools" name="user-content-tools"></a>
 
 ### 技术与工具
 
@@ -272,7 +272,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <img src="./assets/starlight.svg" width="100%" alt="" />
 
-<a name="beyond"></a>
+<a id="beyond" name="user-content-beyond"></a>
 
 ## 04 · 代码之外
 
@@ -280,13 +280,13 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <table width="100%">
   <tr>
-    <td align="center" width="33%"><a href="#games"><img src="./assets/beyond-games.svg" alt="星空下的赛车与手柄" width="100%" /><br /><strong>游戏</strong></a></td>
-    <td align="center" width="33%"><a href="#arts"><img src="./assets/beyond-arts.svg" alt="棋盘、棋子与鼓槌" width="100%" /><br /><strong>文艺</strong></a></td>
-    <td align="center" width="33%"><a href="#sports"><img src="./assets/beyond-sports.svg" alt="守门员扑救" width="100%" /><br /><strong>运动</strong></a></td>
+    <td align="center" width="33%"><a href="#user-content-games"><img src="./assets/beyond-games.svg" alt="星空下的赛车与手柄" width="100%" /><br /><strong>游戏</strong></a></td>
+    <td align="center" width="33%"><a href="#user-content-arts"><img src="./assets/beyond-arts.svg" alt="棋盘、棋子与鼓槌" width="100%" /><br /><strong>文艺</strong></a></td>
+    <td align="center" width="33%"><a href="#user-content-sports"><img src="./assets/beyond-sports.svg" alt="守门员扑救" width="100%" /><br /><strong>运动</strong></a></td>
   </tr>
 </table>
 
-<a name="games"></a>
+<a id="games" name="user-content-games"></a>
 
 ### 游戏
 
@@ -299,7 +299,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 - **我的世界** · 喜欢研究红石，在生电与建筑方面也有一定经验；注重设计简单实用的红石机器，以及外观美观的基地和机器。
 - **其他游戏与赛事** · 还接触皇室战争、王者荣耀、明日方舟、CSGO 等游戏；关注 QQ 飞车、王者荣耀、PUBG、CSGO 等项目的联赛。
 
-<a name="arts"></a>
+<a id="arts" name="user-content-arts"></a>
 
 ### 文艺
 
@@ -307,7 +307,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 - **乐器：** 架子鼓、陶笛、口琴、非洲鼓、尤克里里；主要擅长架子鼓，已获得六级证书。
 - **其他爱好：** 书法、拼豆、魔方与美食等。
 
-<a name="sports"></a>
+<a id="sports" name="user-content-sports"></a>
 
 ### 运动
 
@@ -318,7 +318,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <img src="./assets/airmail.svg" width="100%" alt="" />
 
-<a name="contact"></a>
+<a id="contact" name="user-content-contact"></a>
 
 ## 05 · 联系我
 
@@ -328,4 +328,4 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 - **云曦车队考核群 QQ：** 463317913
 - **微信：** srendipity_Lin0731（添加时请注明你是谁和来意）
 
-<p align="center"><a href="https://serendipitylin0731.github.io/">前往网页版主页 ↗</a> &nbsp; · &nbsp; <a href="#profile">回到顶部 ↑</a></p>
+<p align="center"><a href="https://serendipitylin0731.github.io/">前往网页版主页 ↗</a> &nbsp; · &nbsp; <a href="#user-content-profile">回到顶部 ↑</a></p>

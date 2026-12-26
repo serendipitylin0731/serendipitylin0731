@@ -1,4 +1,4 @@
-<p align="right"><a name="profile"></a><a href="https://serendipitylin0731.github.io/?lang=en">Interactive site ↗</a> &nbsp;·&nbsp; <a href="mailto:serendipity_lin@sjtu.edu.cn">Email me</a> &nbsp;·&nbsp; <a href="./README.md">简体中文</a> · <strong>English</strong></p>
+<p align="right"><a id="profile" name="user-content-profile"></a><a href="https://serendipitylin0731.github.io/?lang=en">Interactive site ↗</a> &nbsp;·&nbsp; <a href="mailto:serendipity_lin@sjtu.edu.cn">Email me</a> &nbsp;·&nbsp; <a href="./README.md">简体中文</a> · <strong>English</strong></p>
 
 <p align="center">
   <a href="https://serendipitylin0731.github.io/?lang=en">
@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="#about">About</a> &nbsp;·&nbsp; <a href="#journey">Journey</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#beyond">Beyond code</a> &nbsp;·&nbsp; <a href="#contact">Contact</a>
+  <a href="#user-content-about">About</a> &nbsp;·&nbsp; <a href="#user-content-journey">Journey</a> &nbsp;·&nbsp; <a href="#user-content-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content-beyond">Beyond code</a> &nbsp;·&nbsp; <a href="#user-content-contact">Contact</a>
 </p>
 
-<a name="about"></a>
+<a id="about" name="user-content-about"></a>
 
 ## 01 · About me
 
@@ -25,7 +25,7 @@ I enjoy turning problems from studying and everyday life into useful tools. My p
 
 I'm interested in thought puzzles, mathematics, and programming problems. I often explore them on my own and would love to share ideas and discuss them with others!
 
-<a name="journey"></a>
+<a id="journey" name="user-content-journey"></a>
 
 ## 02 · Education and awards
 
@@ -61,12 +61,12 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 <img src="./assets/starlight.svg" width="100%" alt="" />
 
-<a name="projects"></a>
+<a id="projects" name="user-content-projects"></a>
 
 ## 03 · Projects
 
 <p align="center">
-  <a href="#current">Current</a> &nbsp;·&nbsp; <a href="#extensions">Extensions</a> &nbsp;·&nbsp; <a href="#software">Software</a> &nbsp;·&nbsp; <a href="#resources">Resources</a> &nbsp;·&nbsp; <a href="#tools">Tools</a>
+  <a href="#user-content-current">Current</a> &nbsp;·&nbsp; <a href="#user-content-extensions">Extensions</a> &nbsp;·&nbsp; <a href="#user-content-software">Software</a> &nbsp;·&nbsp; <a href="#user-content-resources">Resources</a> &nbsp;·&nbsp; <a href="#user-content-tools">Tools</a>
 </p>
 
 ### Selected projects
@@ -130,7 +130,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 </table>
 </div>
 
-<a name="current"></a>
+<a id="current" name="user-content-current"></a>
 
 ### Current projects
 
@@ -149,7 +149,7 @@ I serve as a teaching assistant for [Programming and Data Structures in the 2026
 **Academic scheduling**<br />
 I develop and customize templates for an academic scheduling system. This project is not yet open source. Feel free to email me about it.
 
-<a name="extensions"></a>
+<a id="extensions" name="user-content-extensions"></a>
 
 ### VS Code extensions
 
@@ -165,7 +165,7 @@ An independently developed VS Code extension showing Codex quota for the five-ho
 **CP Tester · VS Code local judge extension** · [Linux](https://github.com/serendipitylin0731/CP_Tester_Linux) / [Windows](https://github.com/serendipitylin0731/CP_Tester_Windows)<br />
 An independently developed VS Code local judge for C, C++, and Python. Add cases manually or import `.in` / `.out` files in batches, set time and memory limits, and inspect each case’s verdict and resource usage (Nailong approves, just kidding).
 
-<a name="software"></a>
+<a id="software" name="user-content-software"></a>
 
 ### Software
 
@@ -213,7 +213,7 @@ A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class
 
 > I occasionally release fixes and improvements for these extensions and apps.
 
-<a name="resources"></a>
+<a id="resources" name="user-content-resources"></a>
 
 ### Shared resources
 
@@ -244,7 +244,7 @@ I wrote the [Beginner Computing Guides](https://github.com/serendipitylin0731/In
 
 My [Documents repository](https://github.com/serendipitylin0731/Documents) collects presentation slides, posters, research articles, and materials for high school students. Feel free to use them as a reference.
 
-<a name="tools"></a>
+<a id="tools" name="user-content-tools"></a>
 
 ### Languages and tools
 
@@ -272,7 +272,7 @@ My [Documents repository](https://github.com/serendipitylin0731/Documents) colle
 
 <img src="./assets/starlight.svg" width="100%" alt="" />
 
-<a name="beyond"></a>
+<a id="beyond" name="user-content-beyond"></a>
 
 ## 04 · Beyond code
 
@@ -280,13 +280,13 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 <table width="100%">
   <tr>
-    <td align="center" width="33%"><a href="#games"><img src="./assets/beyond-games.svg" alt="A race car and a controller" width="100%" /><br /><strong>Games</strong></a></td>
-    <td align="center" width="33%"><a href="#arts"><img src="./assets/beyond-arts.svg" alt="Chess knight and drum" width="100%" /><br /><strong>Arts &amp; hobbies</strong></a></td>
-    <td align="center" width="33%"><a href="#sports"><img src="./assets/beyond-sports.svg" alt="A goalkeeper making a save" width="100%" /><br /><strong>Sports</strong></a></td>
+    <td align="center" width="33%"><a href="#user-content-games"><img src="./assets/beyond-games.svg" alt="A race car and a controller" width="100%" /><br /><strong>Games</strong></a></td>
+    <td align="center" width="33%"><a href="#user-content-arts"><img src="./assets/beyond-arts.svg" alt="Chess knight and drum" width="100%" /><br /><strong>Arts &amp; hobbies</strong></a></td>
+    <td align="center" width="33%"><a href="#user-content-sports"><img src="./assets/beyond-sports.svg" alt="A goalkeeper making a save" width="100%" /><br /><strong>Sports</strong></a></td>
   </tr>
 </table>
 
-<a name="games"></a>
+<a id="games" name="user-content-games"></a>
 
 ### Games
 
@@ -299,7 +299,7 @@ Beyond coding, I devote time to games, board games, music, and sports.
 - **Minecraft** · I enjoy redstone and have experience in technical survival and building. I focus on designing practical redstone machines, as well as visually appealing bases and machinery.
 - **Other games and esports** · I also play Clash Royale, Honor of Kings, Arknights, and CS:GO, and follow QQ Speed, Honor of Kings, PUBG, and CS:GO leagues.
 
-<a name="arts"></a>
+<a id="arts" name="user-content-arts"></a>
 
 ### Arts and hobbies
 
@@ -307,7 +307,7 @@ Beyond coding, I devote time to games, board games, music, and sports.
 - **Instruments:** Drum kit, ocarina, harmonica, African drum, and ukulele. Drums are my main instrument, and I have earned a Level 6 certificate.
 - **Other interests:** Calligraphy, fuse beads, Rubik's Cubes, and food, among others.
 
-<a name="sports"></a>
+<a id="sports" name="user-content-sports"></a>
 
 ### Sports
 
@@ -318,7 +318,7 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 <img src="./assets/airmail.svg" width="100%" alt="" />
 
-<a name="contact"></a>
+<a id="contact" name="user-content-contact"></a>
 
 ## 05 · Get in touch
 
@@ -328,4 +328,4 @@ Have a project idea, want to discuss a course, or interested in collaborating? R
 - **Yunxi team assessment QQ group:** 463317913
 - **WeChat:** srendipity_Lin0731 (please say who you are and why you're reaching out when adding me)
 
-<p align="center"><a href="https://serendipitylin0731.github.io/?lang=en">Visit the website ↗</a> &nbsp; · &nbsp; <a href="#profile">Back to top ↑</a></p>
+<p align="center"><a href="https://serendipitylin0731.github.io/?lang=en">Visit the website ↗</a> &nbsp; · &nbsp; <a href="#user-content-profile">Back to top ↑</a></p>
