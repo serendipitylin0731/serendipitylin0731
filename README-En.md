@@ -277,15 +277,8 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 - **QQ Speed** · UID `44758614`, iOS/QQ account, and a member of the [Yunxi team](https://www.douyin.com/user/MS4wLjABAAAA5cQxzhgNTyrF6Nzu1o-rQjxXcQnFDkVfGVZofKXqukvKc4JqRauw4z-jXmtkR6JV). I have stayed above 1,000 points in the Racing God rank for multiple seasons and actively serve as a team examiner. My account has the full T-series and league lineup; I have experience organizing competitions and am familiar with the S-League.
 
-  <a href="https://serendipitylin0731.github.io/?lang=en#beyond"><img src="./assets/tracks-en.svg" width="100%" alt="My four strongest QQ Speed tracks and eight favorites" /></a>
-
-  <details>
-  <summary>🗺️ Track names and official links</summary>
-
-  - **My strongest tracks** &nbsp; [Utopia](https://speedm.qq.com/zlkdatasys/data/maps/165.html) · [Soulrift](https://speedm.qq.com/zlkdatasys/data/maps/190.html) · [The Circular City of Troy](https://speedm.qq.com/zlkdatasys/data/maps/158.html) · [Titan’s Peak](https://speedm.qq.com/zlkdatasys/data/maps/173.html)
-  - **Favorite tracks** &nbsp; [Mars Base](https://speedm.qq.com/zlkdatasys/data/maps/185.html) · [Mountains and Seas of Fujian](https://speedm.qq.com/zlkdatasys/data/maps/180.html) · [Snow Chasm](https://speedm.qq.com/zlkdatasys/data/maps/163.html) · [Crimson Leaves Town](https://speedm.qq.com/zlkdatasys/data/maps/153.html) · [All the way to Qian](https://speedm.qq.com/zlkdatasys/data/maps/118.html) · [Spring’s Footsteps](https://speedm.qq.com/zlkdatasys/data/maps/205.html) · [Scenic Hills](https://speedm.qq.com/zlkdatasys/data/maps/37.html) · [Decisive Battle! Top of Snow Mountain](https://speedm.qq.com/zlkdatasys/data/maps/135.html)
-
-  </details>
+  - 👑 **My strongest tracks** &nbsp; [Utopia](https://speedm.qq.com/zlkdatasys/data/maps/165.html) · [Soulrift](https://speedm.qq.com/zlkdatasys/data/maps/190.html) · [The Circular City of Troy](https://speedm.qq.com/zlkdatasys/data/maps/158.html) · [Titan’s Peak](https://speedm.qq.com/zlkdatasys/data/maps/173.html)
+  - 🗺️ **Favorite tracks** &nbsp; [Mars Base](https://speedm.qq.com/zlkdatasys/data/maps/185.html) · [Mountains and Seas of Fujian](https://speedm.qq.com/zlkdatasys/data/maps/180.html) · [Snow Chasm](https://speedm.qq.com/zlkdatasys/data/maps/163.html) · [Crimson Leaves Town](https://speedm.qq.com/zlkdatasys/data/maps/153.html) · [All the way to Qian](https://speedm.qq.com/zlkdatasys/data/maps/118.html) · [Spring’s Footsteps](https://speedm.qq.com/zlkdatasys/data/maps/205.html) · [Scenic Hills](https://speedm.qq.com/zlkdatasys/data/maps/37.html) · [Decisive Battle! Top of Snow Mountain](https://speedm.qq.com/zlkdatasys/data/maps/135.html)
 
 - **Peacekeeper Elite** · I have reached high-star Ace rank for several consecutive seasons. I primarily lead the squad and can also drive or snipe; I enjoy the classic Island and Valley maps. In Superpower Showdown, I mainly play Phantom Hunter (幻影猎手) and Lightning Vanguard (闪电尖兵), while filling in as Dimensional Geek (次元极客) or Combat Medic (战地医师) when needed. My squad has placed in the top three of online competitions multiple times.
 - **Minecraft** · I enjoy redstone and have experience in technical survival and building. I focus on designing practical redstone machines, as well as visually appealing bases and machinery.
