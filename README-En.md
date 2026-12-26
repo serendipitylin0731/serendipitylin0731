@@ -173,7 +173,7 @@ Beyond coding, I devote time to games, board games, music, and sports.
 Have a project idea, want to discuss a course, or interested in collaborating? Reach me through any of the following channels. You can also visit my [GitHub profile](https://github.com/serendipitylin0731).
 
 - **Email:** [serendipity_lin@sjtu.edu.cn](mailto:serendipity_lin@sjtu.edu.cn)
-- **Yunxi team assessment QQ group:** 743475670
+- **Yunxi team assessment QQ group:** 463317913
 - **WeChat:** srendipity_Lin0731 (please say who you are and why you're reaching out when adding me)
 
 <p align="center">

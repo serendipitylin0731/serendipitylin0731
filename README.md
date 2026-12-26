@@ -173,7 +173,7 @@
 有项目想法、课程交流或合作建议，欢迎通过以下方式联系我。也可以访问我的 [GitHub 主页](https://github.com/serendipitylin0731)。
 
 - **个人邮箱：** [serendipity_lin@sjtu.edu.cn](mailto:serendipity_lin@sjtu.edu.cn)
-- **云曦车队考核群 QQ：** 743475670
+- **云曦车队考核群 QQ：** 463317913
 - **微信：** srendipity_Lin0731（添加时请注明你是谁和来意）
 
 <p align="center">
