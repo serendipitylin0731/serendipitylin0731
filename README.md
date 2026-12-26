@@ -65,8 +65,7 @@
 
 ## 03 · 我的项目
 
-<details>
-<summary><strong>精选项目</strong></summary>
+### 精选项目
 
 <div align="center">
 <table width="100%">
@@ -127,12 +126,9 @@
 </table>
 </div>
 
-</details>
-
 <a id="current" name="user-content-current"></a>
 
-<details>
-<summary><strong>近期项目</strong></summary>
+### 近期项目
 
 **[一路向上 · Canvas 年度学习报告](https://github.com/serendipitylin0731/Canvas_Yearly_Report)**<br />
 从 Canvas 年度记录生成可离线浏览的七页报告，沿校园路线回顾课程、作业与学习时光，并解锁年度形象与可导出的纪念卡。
@@ -148,8 +144,6 @@
 
 **教务排课**<br />
 开发和定制教务排课系统模板。项目暂未开源，欢迎通过邮件交流。
-
-</details>
 
 <a id="extensions" name="user-content-extensions"></a>
 
@@ -223,8 +217,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <a id="resources" name="user-content-resources"></a>
 
-<details>
-<summary><strong>资料分享</strong></summary>
+### 资料分享
 
 <div align="center">
 <table width="100%">
@@ -253,12 +246,9 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 [Documents 仓库](https://github.com/serendipitylin0731/Documents)收录我的报告演示文档、演示海报、研究相关文章和高中学习资料，欢迎参考。
 
-</details>
-
 <a id="tools" name="user-content-tools"></a>
 
-<details>
-<summary><strong>技术与工具</strong></summary>
+### 技术与工具
 
 <p align="center">
   <picture>
@@ -271,8 +261,6 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 - **开发环境** · VS Code · PyCharm · Node.js · WSL · Git · CMake · GCC
 - **数据与图示** · Jupyter · SQLite · Origin · LabVIEW · GeoGebra · Mermaid
 - **文档** · Markdown · LaTeX
-
-</details>
 
 <img src="./assets/starlight.svg" width="100%" alt="" />
 

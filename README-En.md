@@ -65,8 +65,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 ## 03 · Projects
 
-<details>
-<summary><strong>Selected projects</strong></summary>
+### Selected projects
 
 <div align="center">
 <table width="100%">
@@ -127,12 +126,9 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 </table>
 </div>
 
-</details>
-
 <a id="current" name="user-content-current"></a>
 
-<details>
-<summary><strong>Current projects</strong></summary>
+### Current projects
 
 **[SJTU Canvas Yearly Report](https://github.com/serendipitylin0731/Canvas_Yearly_Report)**<br />
 An offline seven-page report generated from annual Canvas records. Follow a campus route through courses, assignments, and study time, then unlock a yearly avatar and export a keepsake card.
@@ -148,8 +144,6 @@ I serve as a teaching assistant for [Programming and Data Structures in the 2026
 
 **Academic scheduling**<br />
 I develop and customize templates for an academic scheduling system. This project is not yet open source. Feel free to email me about it.
-
-</details>
 
 <a id="extensions" name="user-content-extensions"></a>
 
@@ -223,8 +217,7 @@ A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class
 
 <a id="resources" name="user-content-resources"></a>
 
-<details>
-<summary><strong>Shared resources</strong></summary>
+### Shared resources
 
 <div align="center">
 <table width="100%">
@@ -253,12 +246,9 @@ I wrote the [Beginner Computing Guides](https://github.com/serendipitylin0731/In
 
 My [Documents repository](https://github.com/serendipitylin0731/Documents) collects presentation slides, posters, research articles, and materials for high school students. Feel free to use them as a reference.
 
-</details>
-
 <a id="tools" name="user-content-tools"></a>
 
-<details>
-<summary><strong>Languages and tools</strong></summary>
+### Languages and tools
 
 <p align="center">
   <picture>
@@ -271,8 +261,6 @@ My [Documents repository](https://github.com/serendipitylin0731/Documents) colle
 - **Development environment** · VS Code · PyCharm · Node.js · WSL · Git · CMake · GCC
 - **Data and diagrams** · Jupyter · SQLite · Origin · LabVIEW · GeoGebra · Mermaid
 - **Documentation** · Markdown · LaTeX
-
-</details>
 
 <img src="./assets/starlight.svg" width="100%" alt="" />
 
