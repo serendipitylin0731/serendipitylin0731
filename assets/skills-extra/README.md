@@ -1,4 +1,6 @@
-The additional skill icons are stored locally for the Chinese and English profile READMEs.
+The Chinese and English profile READMEs use local copies of the [Skill Icons](https://skillicons.dev/) set in `../skills-dark.svg` and `../skills-light.svg`, with animation added for the homepage.
+
+The additional icons in this directory come from the following sources.
 
 - Windows, GCC, Jupyter, and LabVIEW: [Devicon](https://github.com/devicons/devicon).
 - Mermaid: [Simple Icons](https://github.com/simple-icons/simple-icons).

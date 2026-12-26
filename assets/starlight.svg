@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 54" width="1000" height="54" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="line">
+      <stop stop-color="#568ddc" stop-opacity="0"/><stop offset=".44" stop-color="#568ddc"/>
+      <stop offset=".56" stop-color="#a694e4"/><stop offset="1" stop-color="#a694e4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 27H455M545 27H1000" stroke="url(#line)" stroke-width="1.2"/>
+  <path d="M500 9Q502 25 514 27Q502 29 500 45Q498 29 486 27Q498 25 500 9Z" fill="#e8aa53">
+    <animate attributeName="opacity" values="1;.54;1" dur="3.8s" repeatCount="indefinite"/>
+  </path>
+  <g transform="rotate(-18 500 27)">
+    <ellipse cx="500" cy="27" rx="34" ry="10" stroke="#83a9e5"/>
+    <g fill="#659de8">
+      <animateMotion dur="9s" repeatCount="indefinite" path="M466 27a34 10 0 1 0 68 0a34 10 0 1 0-68 0"/>
+      <circle r="7" opacity=".22"/><circle r="3"/>
+    </g>
+  </g>
+</svg>
