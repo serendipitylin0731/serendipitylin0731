@@ -1,6 +1,6 @@
 The Chinese and English profile READMEs use local copies of the [Skill Icons](https://skillicons.dev/) set in `../skills-dark.svg` and `../skills-light.svg`, with animation added for the homepage.
 
-The additional icons in this directory come from the following sources.
+The homepage exporter embeds the seven icons from this directory into the last row of each skill panel so the browser only has to fetch one file per theme.
 
 - Windows, GCC, Jupyter, and LabVIEW: [Devicon](https://github.com/devicons/devicon).
 - Mermaid: [Simple Icons](https://github.com/simple-icons/simple-icons).

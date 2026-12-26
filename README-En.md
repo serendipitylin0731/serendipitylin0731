@@ -65,11 +65,8 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 ## 03 · Projects
 
-<p align="center">
-  <a href="#user-content-current">Current</a> &nbsp;·&nbsp; <a href="#user-content-extensions">Extensions</a> &nbsp;·&nbsp; <a href="#user-content-software">Software</a> &nbsp;·&nbsp; <a href="#user-content-resources">Resources</a> &nbsp;·&nbsp; <a href="#user-content-tools">Tools</a>
-</p>
-
-### Selected projects
+<details>
+<summary><strong>Selected projects</strong></summary>
 
 <div align="center">
 <table width="100%">
@@ -78,7 +75,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
       <a href="https://github.com/serendipitylin0731/YunXi-Gaming">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/yunxi-gaming-visual-light.svg" />
-          <img src="./assets/projects/yunxi-gaming-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/yunxi-gaming-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>YunXi</strong>
       </a>
     </td>
@@ -86,7 +83,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
       <a href="https://github.com/serendipitylin0731/desktop_pet">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/desktop-pet-visual-light.svg" />
-          <img src="./assets/projects/desktop-pet-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/desktop-pet-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>YingPet</strong>
       </a>
     </td>
@@ -96,7 +93,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
       <a href="https://github.com/serendipitylin0731/Sunson_Online_Judge">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/sunson-oj-visual-light.svg" />
-          <img src="./assets/projects/sunson-oj-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/sunson-oj-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>Sunson OJ</strong>
       </a>
     </td>
@@ -104,7 +101,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
       <a href="https://github.com/serendipitylin0731/Canvas_helper_for_SJTU">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/canvas-helper-visual-light.svg" />
-          <img src="./assets/projects/canvas-helper-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/canvas-helper-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>Canvas</strong>
       </a>
     </td>
@@ -114,7 +111,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
       <a href="https://github.com/serendipitylin0731/markdown_preview-compiler">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/markdown-visual-light.svg" />
-          <img src="./assets/projects/markdown-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/markdown-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>Markdown</strong>
       </a>
     </td>
@@ -122,7 +119,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
       <a href="https://github.com/serendipitylin0731/better_ticket_planner_for_12306">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/rail-visual-light.svg" />
-          <img src="./assets/projects/rail-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/rail-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>Trajectory</strong>
       </a>
     </td>
@@ -130,9 +127,12 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 </table>
 </div>
 
+</details>
+
 <a id="current" name="user-content-current"></a>
 
-### Current projects
+<details>
+<summary><strong>Current projects</strong></summary>
 
 **[SJTU Canvas Yearly Report](https://github.com/serendipitylin0731/Canvas_Yearly_Report)**<br />
 An offline seven-page report generated from annual Canvas records. Follow a campus route through courses, assignments, and study time, then unlock a yearly avatar and export a keepsake card.
@@ -149,9 +149,12 @@ I serve as a teaching assistant for [Programming and Data Structures in the 2026
 **Academic scheduling**<br />
 I develop and customize templates for an academic scheduling system. This project is not yet open source. Feel free to email me about it.
 
+</details>
+
 <a id="extensions" name="user-content-extensions"></a>
 
-### VS Code extensions
+<details>
+<summary><strong>VS Code extensions</strong></summary>
 
 **[Shit Code Detector](https://github.com/serendipitylin0731/shit-code_detector)**<br />
 A code style checker I built for VS Code. It analyzes the current project, active file, or an HTTPS Git repository. Local rules and optional AI review produce a 0–9 score, with file filters, traceable issues, and report export.
@@ -165,9 +168,12 @@ An independently developed VS Code extension showing Codex quota for the five-ho
 **CP Tester · VS Code local judge extension** · [Linux](https://github.com/serendipitylin0731/CP_Tester_Linux) / [Windows](https://github.com/serendipitylin0731/CP_Tester_Windows)<br />
 An independently developed VS Code local judge for C, C++, and Python. Add cases manually or import `.in` / `.out` files in batches, set time and memory limits, and inspect each case’s verdict and resource usage (Nailong approves, just kidding).
 
+</details>
+
 <a id="software" name="user-content-software"></a>
 
-### Software
+<details>
+<summary><strong>Software</strong></summary>
 
 **[YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming)**<br />
 A team management site for QQ Speed Mobile with roster approvals, random track draws, weekly challenge voting and rankings, match scoring, and PNG race reports.
@@ -213,9 +219,12 @@ A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class
 
 > I occasionally release fixes and improvements for these extensions and apps.
 
+</details>
+
 <a id="resources" name="user-content-resources"></a>
 
-### Shared resources
+<details>
+<summary><strong>Shared resources</strong></summary>
 
 <div align="center">
 <table width="100%">
@@ -224,7 +233,7 @@ A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class
       <a href="https://github.com/serendipitylin0731/Instuction">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/guides-visual-light.svg" />
-          <img src="./assets/projects/guides-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/guides-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>Guides</strong>
       </a>
     </td>
@@ -232,7 +241,7 @@ A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class
       <a href="https://github.com/serendipitylin0731/Documents">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/documents-visual-light.svg" />
-          <img src="./assets/projects/documents-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/documents-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>Documents</strong>
       </a>
     </td>
@@ -244,31 +253,26 @@ I wrote the [Beginner Computing Guides](https://github.com/serendipitylin0731/In
 
 My [Documents repository](https://github.com/serendipitylin0731/Documents) collects presentation slides, posters, research articles, and materials for high school students. Feel free to use them as a reference.
 
+</details>
+
 <a id="tools" name="user-content-tools"></a>
 
-### Languages and tools
+<details>
+<summary><strong>Languages and tools</strong></summary>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
-    <img src="./assets/skills-dark.svg" alt="Icons for C, C++, Python, JavaScript, Bash, HTML, CSS, Markdown, LaTeX, VS Code, PyCharm, Git, CMake, WSL/Linux, Node.js, and SQLite" />
+    <img loading="lazy" src="./assets/skills-dark.svg" alt="Languages and tools listed below" />
   </picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/skills-extra/windows11.svg" /><img src="./assets/skills-extra/windows11-dark.svg" alt="WSL / Windows" width="34" height="34" /></picture>
-  <img src="./assets/skills-extra/gcc.svg" alt="GCC" width="34" height="34" />
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/skills-extra/jupyter.svg" /><img src="./assets/skills-extra/jupyter-dark.svg" alt="Jupyter" width="34" height="34" /></picture>
-  <img src="./assets/skills-extra/origin.png" alt="Origin" width="34" height="34" />
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/skills-extra/labview.svg" /><img src="./assets/skills-extra/labview-dark.svg" alt="LabVIEW" width="34" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/skills-extra/geogebra.svg" /><img src="./assets/skills-extra/geogebra-dark.svg" alt="GeoGebra" width="34" height="34" /></picture>
-  <img src="./assets/skills-extra/mermaid.svg" alt="Mermaid" width="34" height="34" />
 </p>
 
 - **Programming and web** · C · C++ · Python · JavaScript · Bash/Shell · HTML/CSS
 - **Development environment** · VS Code · PyCharm · Node.js · WSL · Git · CMake · GCC
 - **Data and diagrams** · Jupyter · SQLite · Origin · LabVIEW · GeoGebra · Mermaid
 - **Documentation** · Markdown · LaTeX
+
+</details>
 
 <img src="./assets/starlight.svg" width="100%" alt="" />
 

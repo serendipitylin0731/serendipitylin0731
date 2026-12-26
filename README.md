@@ -65,11 +65,8 @@
 
 ## 03 · 我的项目
 
-<p align="center">
-  <a href="#user-content-current">近期项目</a> &nbsp;·&nbsp; <a href="#user-content-extensions">插件</a> &nbsp;·&nbsp; <a href="#user-content-software">软件</a> &nbsp;·&nbsp; <a href="#user-content-resources">资料</a> &nbsp;·&nbsp; <a href="#user-content-tools">工具</a>
-</p>
-
-### 精选项目
+<details>
+<summary><strong>精选项目</strong></summary>
 
 <div align="center">
 <table width="100%">
@@ -78,7 +75,7 @@
       <a href="https://github.com/serendipitylin0731/YunXi-Gaming">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/yunxi-gaming-visual-light.svg" />
-          <img src="./assets/projects/yunxi-gaming-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/yunxi-gaming-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>云曦车队</strong>
       </a>
     </td>
@@ -86,7 +83,7 @@
       <a href="https://github.com/serendipitylin0731/desktop_pet">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/desktop-pet-visual-light.svg" />
-          <img src="./assets/projects/desktop-pet-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/desktop-pet-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>宠映工坊</strong>
       </a>
     </td>
@@ -96,7 +93,7 @@
       <a href="https://github.com/serendipitylin0731/Sunson_Online_Judge">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/sunson-oj-visual-light.svg" />
-          <img src="./assets/projects/sunson-oj-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/sunson-oj-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>星火 OJ</strong>
       </a>
     </td>
@@ -104,7 +101,7 @@
       <a href="https://github.com/serendipitylin0731/Canvas_helper_for_SJTU">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/canvas-helper-visual-light.svg" />
-          <img src="./assets/projects/canvas-helper-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/canvas-helper-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>Canvas 助手</strong>
       </a>
     </td>
@@ -114,7 +111,7 @@
       <a href="https://github.com/serendipitylin0731/markdown_preview-compiler">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/markdown-visual-light.svg" />
-          <img src="./assets/projects/markdown-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/markdown-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>Markdown</strong>
       </a>
     </td>
@@ -122,7 +119,7 @@
       <a href="https://github.com/serendipitylin0731/better_ticket_planner_for_12306">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/rail-visual-light.svg" />
-          <img src="./assets/projects/rail-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/rail-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>轨迹</strong>
       </a>
     </td>
@@ -130,9 +127,12 @@
 </table>
 </div>
 
+</details>
+
 <a id="current" name="user-content-current"></a>
 
-### 近期项目
+<details>
+<summary><strong>近期项目</strong></summary>
 
 **[一路向上 · Canvas 年度学习报告](https://github.com/serendipitylin0731/Canvas_Yearly_Report)**<br />
 从 Canvas 年度记录生成可离线浏览的七页报告，沿校园路线回顾课程、作业与学习时光，并解锁年度形象与可导出的纪念卡。
@@ -149,9 +149,12 @@
 **教务排课**<br />
 开发和定制教务排课系统模板。项目暂未开源，欢迎通过邮件交流。
 
+</details>
+
 <a id="extensions" name="user-content-extensions"></a>
 
-### VS Code 插件
+<details>
+<summary><strong>VS Code 插件</strong></summary>
 
 **[Shit Code Detector](https://github.com/serendipitylin0731/shit-code_detector)**<br />
 独立开发的 VS Code 代码风格评分插件。扫描当前项目、编辑器单文件或 HTTPS Git 仓库，结合本地规则与可选 AI 审查给出 0–9 分，支持筛选规则、问题追溯和报告导出。
@@ -165,9 +168,12 @@
 **CP Tester · VS Code 算法测评插件** · [Linux](https://github.com/serendipitylin0731/CP_Tester_Linux) / [Windows](https://github.com/serendipitylin0731/CP_Tester_Windows)<br />
 独立开发的 VS Code 本地测评插件，支持 C、C++、Python。可手动添加用例或批量导入 `.in` / `.out` 数据，设置时间与内存限制，并查看每个测试点的结果、耗时和内存占用（奶龙狂喜 bushi）。
 
+</details>
+
 <a id="software" name="user-content-software"></a>
 
-### 软件
+<details>
+<summary><strong>软件</strong></summary>
 
 **[云曦车队 · YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming)**<br />
 QQ 飞车手游车队的管理网站，支持队伍编制和入队审核、赛道筛选抽图、周作业投票和排行榜，以及赛事计分与 PNG 战报导出。
@@ -213,9 +219,12 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 > 我也会不定期更新这些插件和软件，修复问题、改进功能。
 
+</details>
+
 <a id="resources" name="user-content-resources"></a>
 
-### 资料分享
+<details>
+<summary><strong>资料分享</strong></summary>
 
 <div align="center">
 <table width="100%">
@@ -224,7 +233,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
       <a href="https://github.com/serendipitylin0731/Instuction">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/guides-visual-light.svg" />
-          <img src="./assets/projects/guides-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/guides-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>入门讲义</strong>
       </a>
     </td>
@@ -232,7 +241,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
       <a href="https://github.com/serendipitylin0731/Documents">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/documents-visual-light.svg" />
-          <img src="./assets/projects/documents-visual-dark.svg" width="100%" alt="" />
+          <img loading="lazy" src="./assets/projects/documents-visual-dark.svg" width="100%" alt="" />
         </picture><br /><strong>开放资料</strong>
       </a>
     </td>
@@ -244,31 +253,26 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 [Documents 仓库](https://github.com/serendipitylin0731/Documents)收录我的报告演示文档、演示海报、研究相关文章和高中学习资料，欢迎参考。
 
+</details>
+
 <a id="tools" name="user-content-tools"></a>
 
-### 技术与工具
+<details>
+<summary><strong>技术与工具</strong></summary>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
-    <img src="./assets/skills-dark.svg" alt="C、C++、Python、JavaScript、Bash、HTML、CSS、Markdown、LaTeX、VS Code、PyCharm、Git、CMake、WSL/Linux、Node.js 和 SQLite 的图标" />
+    <img loading="lazy" src="./assets/skills-dark.svg" alt="编程语言与开发工具图标，下方附文字列表" />
   </picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/skills-extra/windows11.svg" /><img src="./assets/skills-extra/windows11-dark.svg" alt="WSL / Windows" width="34" height="34" /></picture>
-  <img src="./assets/skills-extra/gcc.svg" alt="GCC" width="34" height="34" />
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/skills-extra/jupyter.svg" /><img src="./assets/skills-extra/jupyter-dark.svg" alt="Jupyter" width="34" height="34" /></picture>
-  <img src="./assets/skills-extra/origin.png" alt="Origin" width="34" height="34" />
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/skills-extra/labview.svg" /><img src="./assets/skills-extra/labview-dark.svg" alt="LabVIEW" width="34" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/skills-extra/geogebra.svg" /><img src="./assets/skills-extra/geogebra-dark.svg" alt="GeoGebra" width="34" height="34" /></picture>
-  <img src="./assets/skills-extra/mermaid.svg" alt="Mermaid" width="34" height="34" />
 </p>
 
 - **编程语言与网页** · C · C++ · Python · JavaScript · Bash/Shell · HTML/CSS
 - **开发环境** · VS Code · PyCharm · Node.js · WSL · Git · CMake · GCC
 - **数据与图示** · Jupyter · SQLite · Origin · LabVIEW · GeoGebra · Mermaid
 - **文档** · Markdown · LaTeX
+
+</details>
 
 <img src="./assets/starlight.svg" width="100%" alt="" />
 
