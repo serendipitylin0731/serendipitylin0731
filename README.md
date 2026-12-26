@@ -296,8 +296,15 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 - **QQ 飞车** · UID `44758614`，iOS/QQ 账号，加入[车队 · 云曦](https://www.douyin.com/user/MS4wLjABAAAA5cQxzhgNTyrF6Nzu1o-rQjxXcQnFDkVfGVZofKXqukvKc4JqRauw4z-jXmtkR6JV)。多赛季稳定在千分车神以上，积极承担车队考核工作；全 T、全联赛账号，有组织比赛的经验，并熟悉 S-联赛。
 
-  - **个人王图** &nbsp; 流觞曲水、心渊、特洛伊环城、泰坦之巅。
-  - **偏好地图** &nbsp; 火星基地、八闽山海、雪境裂渊、赤城红叶、一路向黔、踏雪寻春、秋名山、决战！雪山之巅。
+  <a href="https://serendipitylin0731.github.io/#beyond"><img src="./assets/tracks-zh.svg" width="100%" alt="QQ 飞车赛道图鉴，左列是四张个人王图，右侧是八张偏好地图" /></a>
+
+  <details>
+  <summary>查看赛道名称与官方图鉴链接</summary>
+
+  - **个人王图** &nbsp; [流觞曲水](https://speedm.qq.com/zlkdatasys/data/maps/165.html)、[心渊](https://speedm.qq.com/zlkdatasys/data/maps/190.html)、[特洛伊环城](https://speedm.qq.com/zlkdatasys/data/maps/158.html)、[泰坦之巅](https://speedm.qq.com/zlkdatasys/data/maps/173.html)
+  - **偏好地图** &nbsp; [火星基地](https://speedm.qq.com/zlkdatasys/data/maps/185.html)、[八闽山海](https://speedm.qq.com/zlkdatasys/data/maps/180.html)、[雪境裂渊](https://speedm.qq.com/zlkdatasys/data/maps/163.html)、[赤城红叶](https://speedm.qq.com/zlkdatasys/data/maps/153.html)、[一路向黔](https://speedm.qq.com/zlkdatasys/data/maps/118.html)、[踏雪寻春](https://speedm.qq.com/zlkdatasys/data/maps/205.html)、[秋名山](https://speedm.qq.com/zlkdatasys/data/maps/37.html)、[决战！雪山之巅](https://speedm.qq.com/zlkdatasys/data/maps/135.html)
+
+  </details>
 
 - **和平精英** · 连续多赛季达到高星王牌。主要担任指挥位，也能担任驾驶位与狙击位；喜欢经典海岛和山谷。超体对抗中主要使用幻影猎手、闪电尖兵，也能使用次元极客、战地医师补位；多次在线上小队竞赛中进入前三。
 - **我的世界** · 喜欢研究红石，在生电与建筑方面也有一定经验；注重设计简单实用的红石机器，以及外观美观的基地和机器。
