@@ -15,7 +15,7 @@
 
 <a id="about" name="user-content-about"></a>
 
-## 01 · About me
+## 01 👋 About me
 
 I'm **Hanfeng Lin** (born July 31, 2007), a Computer Science and Technology student in the **[JOHN Class](https://jhc.sjtu.edu.cn/)** at [Zhiyuan College](https://zhiyuan.sjtu.edu.cn/), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/).
 
@@ -27,7 +27,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 <a id="journey" name="user-content-journey"></a>
 
-## 02 · Education and awards
+## 02 🎓 Education and awards
 
 <p align="center">
   <a href="https://serendipitylin0731.github.io/?lang=en#journey">
@@ -41,14 +41,14 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 <details>
 <summary>Read the timeline and visit the schools</summary>
 
-**Education**
+**🏫 Education**
 
 - 2013.09–2019.06 [Wenling Chengdong Primary School](https://www.baike.com/wikiid/2820791733395514682)
 - 2019.09–2022.06 [Taizhou Jiaojiang Beishu School](https://www.beishu.xin/)
 - 2022.09–2025.06 [Taizhou Sunson Middle School](https://baike.baidu.com/item/%E5%8F%B0%E5%B7%9E%E5%B8%82%E4%B9%A6%E7%94%9F%E4%B8%AD%E5%AD%A6/5269059)
 - Since 2025.09 [Zhiyuan College](https://zhiyuan.sjtu.edu.cn/), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/)
 
-**Competition awards**
+**🏆 Competition awards**
 
 - **2023.09** &nbsp; National High School Mathematics Olympiad, third prize
 - **2024.03** &nbsp; Taizhou mathematics, physics, and informatics first prizes, chemistry second prize
@@ -63,9 +63,9 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 <a id="projects" name="user-content-projects"></a>
 
-## 03 · Projects
+## 03 💻 Projects
 
-### Selected projects
+### ✨ Selected projects
 
 <div align="center">
 <table width="100%">
@@ -128,27 +128,20 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 <a id="current" name="user-content-current"></a>
 
-### Current projects
+### 🛠️ Current projects
 
-**[SJTU Canvas Yearly Report](https://github.com/serendipitylin0731/Canvas_Yearly_Report)**<br />
-An offline seven-page report generated from annual Canvas records. Follow a campus route through courses, assignments, and study time, then unlock a yearly avatar and export a keepsake card.
-
-**[Zhu Le Ge Zhu](https://github.com/serendipitylin0731/yanglegeyang)**<br />
-An offline Android tile-matching game with randomized layouts, saved progress, and customizable tiles. Clearing a round lets players choose a sheep for their pasture.
-
-**[APK Preview](https://github.com/serendipitylin0731/apk_server)**<br />
-A VS Code extension for installing, running, and interacting with APKs. It prepares a local Android environment and supports local or URL packages, phone and tablet layouts, and click, drag, and navigation controls.
-
-**Teaching in the JOHN Class**<br />
-I serve as a teaching assistant for [Programming and Data Structures in the 2026 JOHN Class](https://github.com/SJTUJohnClass) at Zhiyuan College. I'm responsible for [Gitlite, a lightweight Git learning project](https://github.com/SJTUJohnClass/gitlite), and teach [divide and conquer algorithms and sorting](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf) and [search algorithms](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx).
-
-**Academic scheduling**<br />
-I develop and customize templates for an academic scheduling system. This project is not yet open source. Feel free to email me about it.
+| Project | Overview |
+| :---: | :--- |
+| 📊<br />**[SJTU Canvas Yearly Report](https://github.com/serendipitylin0731/Canvas_Yearly_Report)** | Revisit courses, assignments and study time on a campus tour in a seven-page offline report. Unlock a yearly avatar and export a keepsake card. |
+| 🐷<br />**[Zhu Le Ge Zhu](https://github.com/serendipitylin0731/yanglegeyang)** | Match tiles offline on Android with random layouts, saved progress and custom tiles. Win a round to pick a sheep for your pasture. |
+| 📱<br />**[APK Preview](https://github.com/serendipitylin0731/apk_server)** | Install and run APKs from files or URLs in VS Code. The extension sets up Android, supports phone and tablet layouts, and handles taps, drags and navigation. |
+| 🧑‍🏫<br />**JOHN Class** | I’m a teaching assistant for [Programming and Data Structures](https://github.com/SJTUJohnClass) in Zhiyuan College’s 2026 JOHN Class. I manage [Gitlite, a hands-on Git project](https://github.com/SJTUJohnClass/gitlite). My lessons cover [divide and conquer, sorting](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf) and [search algorithms](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx). |
+| 🗓️<br />**Academic scheduling** | I build and customize scheduling templates for schools. The code is not yet public. [Email me](mailto:serendipity_lin@sjtu.edu.cn) for details. |
 
 <a id="extensions" name="user-content-extensions"></a>
 
 <details>
-<summary><strong>VS Code extensions</strong></summary>
+<summary><strong>🧩 VS Code extensions</strong></summary>
 
 **[Shit Code Detector](https://github.com/serendipitylin0731/shit-code_detector)**<br />
 A code style checker I built for VS Code. It analyzes the current project, active file, or an HTTPS Git repository. Local rules and optional AI review produce a 0–9 score, with file filters, traceable issues, and report export.
@@ -167,7 +160,7 @@ An independently developed VS Code local judge for C, C++, and Python. Add cases
 <a id="software" name="user-content-software"></a>
 
 <details>
-<summary><strong>Software</strong></summary>
+<summary><strong>🖥️ Software</strong></summary>
 
 **[YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming)**<br />
 A team management site for QQ Speed Mobile with roster approvals, random track draws, weekly challenge voting and rankings, match scoring, and PNG race reports.
@@ -217,7 +210,7 @@ A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class
 
 <a id="resources" name="user-content-resources"></a>
 
-### Shared resources
+### 📚 Shared resources
 
 <div align="center">
 <table width="100%">
@@ -248,7 +241,7 @@ My [Documents repository](https://github.com/serendipitylin0731/Documents) colle
 
 <a id="tools" name="user-content-tools"></a>
 
-### Languages and tools
+### 🧰 Languages and tools
 
 <p align="center">
   <picture>
@@ -266,7 +259,7 @@ My [Documents repository](https://github.com/serendipitylin0731/Documents) colle
 
 <a id="beyond" name="user-content-beyond"></a>
 
-## 04 · Beyond code
+## 04 🌙 Beyond code
 
 Beyond coding, I devote time to games, board games, music, and sports.
 
@@ -280,14 +273,14 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 <a id="games" name="user-content-games"></a>
 
-### Games
+### 🎮 Games
 
 - **QQ Speed** · UID `44758614`, iOS/QQ account, and a member of the [Yunxi team](https://www.douyin.com/user/MS4wLjABAAAA5cQxzhgNTyrF6Nzu1o-rQjxXcQnFDkVfGVZofKXqukvKc4JqRauw4z-jXmtkR6JV). I have stayed above 1,000 points in the Racing God rank for multiple seasons and actively serve as a team examiner. My account has the full T-series and league lineup; I have experience organizing competitions and am familiar with the S-League.
 
   <a href="https://serendipitylin0731.github.io/?lang=en#beyond"><img src="./assets/tracks-en.svg" width="100%" alt="My four strongest QQ Speed tracks and eight favorites" /></a>
 
   <details>
-  <summary>Track names and official links</summary>
+  <summary>🗺️ Track names and official links</summary>
 
   - **My strongest tracks** &nbsp; [Utopia](https://speedm.qq.com/zlkdatasys/data/maps/165.html) · [Soulrift](https://speedm.qq.com/zlkdatasys/data/maps/190.html) · [The Circular City of Troy](https://speedm.qq.com/zlkdatasys/data/maps/158.html) · [Titan’s Peak](https://speedm.qq.com/zlkdatasys/data/maps/173.html)
   - **Favorite tracks** &nbsp; [Mars Base](https://speedm.qq.com/zlkdatasys/data/maps/185.html) · [Mountains and Seas of Fujian](https://speedm.qq.com/zlkdatasys/data/maps/180.html) · [Snow Chasm](https://speedm.qq.com/zlkdatasys/data/maps/163.html) · [Crimson Leaves Town](https://speedm.qq.com/zlkdatasys/data/maps/153.html) · [All the way to Qian](https://speedm.qq.com/zlkdatasys/data/maps/118.html) · [Spring’s Footsteps](https://speedm.qq.com/zlkdatasys/data/maps/205.html) · [Scenic Hills](https://speedm.qq.com/zlkdatasys/data/maps/37.html) · [Decisive Battle! Top of Snow Mountain](https://speedm.qq.com/zlkdatasys/data/maps/135.html)
@@ -300,7 +293,7 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 <a id="arts" name="user-content-arts"></a>
 
-### Arts and hobbies
+### 🎨 Arts and hobbies
 
 - **Board games:** Chinese chess, international chess, Gomoku, Jungle chess, and Reversi. Chinese chess is my strongest.
 - **Instruments:** Drum kit, ocarina, harmonica, African drum, and ukulele. Drums are my main instrument, and I have earned a Level 6 certificate.
@@ -308,7 +301,7 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 <a id="sports" name="user-content-sports"></a>
 
-### Sports
+### 🏃 Sports
 
 - **Football:** I play goalkeeper; my goal-line skills are stronger, while my footwork remains an area for improvement.
 - **Badminton:** I am good at net shots and sliced drop shots.
@@ -319,12 +312,12 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 <a id="contact" name="user-content-contact"></a>
 
-## 05 · Get in touch
+## 05 📬 Get in touch
 
 Have a project idea, want to discuss a course, or interested in collaborating? Reach me through any of the following channels. You can also visit my [GitHub profile](https://github.com/serendipitylin0731).
 
-- **Email:** [serendipity_lin@sjtu.edu.cn](mailto:serendipity_lin@sjtu.edu.cn)
-- **Yunxi team assessment QQ group:** 463317913
-- **WeChat:** srendipity_Lin0731 (please say who you are and why you're reaching out when adding me)
+- ✉️ **Email:** [serendipity_lin@sjtu.edu.cn](mailto:serendipity_lin@sjtu.edu.cn)
+- 🏁 **Yunxi team assessment QQ group:** 463317913
+- 💬 **WeChat:** srendipity_Lin0731 (please say who you are and why you're reaching out when adding me)
 
 <p align="center"><a href="https://serendipitylin0731.github.io/?lang=en">Visit the website ↗</a> &nbsp; · &nbsp; <a href="#user-content-profile">Back to top ↑</a></p>

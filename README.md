@@ -15,7 +15,7 @@
 
 <a id="about" name="user-content-about"></a>
 
-## 01 · 关于我
+## 01 👋 关于我
 
 我是**林函锋**（2007.07.31），就读于[上海交通大学](https://www.sjtu.edu.cn/)[致远学院](https://zhiyuan.sjtu.edu.cn/)计算机科学与技术专业 **[JOHN 班](https://jhc.sjtu.edu.cn/)**。
 
@@ -27,7 +27,7 @@
 
 <a id="journey" name="user-content-journey"></a>
 
-## 02 · 学习经历与竞赛获奖
+## 02 🎓 学习经历与竞赛获奖
 
 <p align="center">
   <a href="https://serendipitylin0731.github.io/#journey">
@@ -41,14 +41,14 @@
 <details>
 <summary>展开文字版时间轴与学校链接</summary>
 
-**学习经历**
+**🏫 学习经历**
 
 - 2013.09–2019.06 [温岭市城东小学](https://www.baike.com/wikiid/2820791733395514682)
 - 2019.09–2022.06 [台州椒江北书学校](https://www.beishu.xin/)
 - 2022.09–2025.06 [台州市书生中学](https://baike.baidu.com/item/%E5%8F%B0%E5%B7%9E%E5%B8%82%E4%B9%A6%E7%94%9F%E4%B8%AD%E5%AD%A6/5269059)
 - 2025.09 至今 [上海交通大学](https://www.sjtu.edu.cn/)[致远学院](https://zhiyuan.sjtu.edu.cn/)
 
-**竞赛获奖**
+**🏆 竞赛获奖**
 
 - **2023.09** &nbsp; 全国中学生数学奥林匹克三等奖
 - **2024.03** &nbsp; 台州市数学、物理、信息学竞赛一等奖及化学竞赛二等奖
@@ -63,9 +63,9 @@
 
 <a id="projects" name="user-content-projects"></a>
 
-## 03 · 我的项目
+## 03 💻 我的项目
 
-### 精选项目
+### ✨ 精选项目
 
 <div align="center">
 <table width="100%">
@@ -128,27 +128,20 @@
 
 <a id="current" name="user-content-current"></a>
 
-### 近期项目
+### 🛠️ 近期项目
 
-**[一路向上 · Canvas 年度学习报告](https://github.com/serendipitylin0731/Canvas_Yearly_Report)**<br />
-从 Canvas 年度记录生成可离线浏览的七页报告，沿校园路线回顾课程、作业与学习时光，并解锁年度形象与可导出的纪念卡。
-
-**[猪了个猪](https://github.com/serendipitylin0731/yanglegeyang)**<br />
-安卓离线叠牌三消游戏，支持随机牌阵、续玩和砖块搭配。通关后可挑选一只小羊带回牧场。
-
-**[APK Preview](https://github.com/serendipitylin0731/apk_server)**<br />
-在 VS Code 中安装、运行和操作 APK 的预览插件，自动准备本地 Android 环境，支持本地或 URL 安装包、手机与平板布局切换，以及点击、拖动和导航操作。
-
-**JOHN 班教学**<br />
-担任 2026 级致远学院 [JOHN 班程序设计与数据结构](https://github.com/SJTUJohnClass) 助教，负责 [Gitlite：轻量级 Git 学习项目](https://github.com/SJTUJohnClass/gitlite)，并讲解[分治算法与排序](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf)、[搜索算法](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx)。
-
-**教务排课**<br />
-开发和定制教务排课系统模板。项目暂未开源，欢迎通过邮件交流。
+| 项目 | 简介 |
+| :---: | :--- |
+| 📊<br />**[一路向上](https://github.com/serendipitylin0731/Canvas_Yearly_Report)** | 生成可离线阅读的七页 Canvas 年度学习报告。沿校园路线回顾课程、作业与学习时光，解锁年度形象并导出纪念卡。 |
+| 🐷<br />**[猪了个猪](https://github.com/serendipitylin0731/yanglegeyang)** | 安卓离线叠牌三消游戏，支持随机牌阵、续玩和砖块搭配。通关后可以挑一只小羊带回牧场。 |
+| 📱<br />**[APK&nbsp;Preview](https://github.com/serendipitylin0731/apk_server)** | 在 VS Code 中从本地或 URL 安装、运行 APK。自动配置 Android 环境，支持手机与平板布局切换、点击、拖动和导航。 |
+| 🧑‍🏫<br />**JOHN 班** | 担任 2026 级致远学院 [JOHN 班程序设计与数据结构](https://github.com/SJTUJohnClass) 助教，负责 [Gitlite：轻量级 Git 学习项目](https://github.com/SJTUJohnClass/gitlite)，并讲解[分治算法与排序](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf)、[搜索算法](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx)。 |
+| 🗓️<br />**教务排课** | 开发和定制教务排课系统模板。项目暂未开源，欢迎[邮件交流](mailto:serendipity_lin@sjtu.edu.cn)。 |
 
 <a id="extensions" name="user-content-extensions"></a>
 
 <details>
-<summary><strong>VS Code 插件</strong></summary>
+<summary><strong>🧩 VS Code 插件</strong></summary>
 
 **[Shit Code Detector](https://github.com/serendipitylin0731/shit-code_detector)**<br />
 独立开发的 VS Code 代码风格评分插件。扫描当前项目、编辑器单文件或 HTTPS Git 仓库，结合本地规则与可选 AI 审查给出 0–9 分，支持筛选规则、问题追溯和报告导出。
@@ -167,7 +160,7 @@
 <a id="software" name="user-content-software"></a>
 
 <details>
-<summary><strong>软件</strong></summary>
+<summary><strong>🖥️ 软件</strong></summary>
 
 **[云曦车队 · YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming)**<br />
 QQ 飞车手游车队的管理网站，支持队伍编制和入队审核、赛道筛选抽图、周作业投票和排行榜，以及赛事计分与 PNG 战报导出。
@@ -217,7 +210,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <a id="resources" name="user-content-resources"></a>
 
-### 资料分享
+### 📚 资料分享
 
 <div align="center">
 <table width="100%">
@@ -248,7 +241,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <a id="tools" name="user-content-tools"></a>
 
-### 技术与工具
+### 🧰 技术与工具
 
 <p align="center">
   <picture>
@@ -266,7 +259,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <a id="beyond" name="user-content-beyond"></a>
 
-## 04 · 代码之外
+## 04 🌙 代码之外
 
 除编程外，我也持续投入游戏、棋类、音乐与运动。
 
@@ -280,14 +273,14 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <a id="games" name="user-content-games"></a>
 
-### 游戏
+### 🎮 游戏
 
 - **QQ 飞车** · UID `44758614`，iOS/QQ 账号，加入[车队 · 云曦](https://www.douyin.com/user/MS4wLjABAAAA5cQxzhgNTyrF6Nzu1o-rQjxXcQnFDkVfGVZofKXqukvKc4JqRauw4z-jXmtkR6JV)。多赛季稳定在千分车神以上，积极承担车队考核工作；全 T、全联赛账号，有组织比赛的经验，并熟悉 S-联赛。
 
   <a href="https://serendipitylin0731.github.io/#beyond"><img src="./assets/tracks-zh.svg" width="100%" alt="QQ 飞车赛道图鉴，左列是四张个人王图，右侧是八张偏好地图" /></a>
 
   <details>
-  <summary>查看赛道名称与官方图鉴链接</summary>
+  <summary>🗺️ 查看赛道名称与官方图鉴链接</summary>
 
   - **个人王图** &nbsp; [流觞曲水](https://speedm.qq.com/zlkdatasys/data/maps/165.html)、[心渊](https://speedm.qq.com/zlkdatasys/data/maps/190.html)、[特洛伊环城](https://speedm.qq.com/zlkdatasys/data/maps/158.html)、[泰坦之巅](https://speedm.qq.com/zlkdatasys/data/maps/173.html)
   - **偏好地图** &nbsp; [火星基地](https://speedm.qq.com/zlkdatasys/data/maps/185.html)、[八闽山海](https://speedm.qq.com/zlkdatasys/data/maps/180.html)、[雪境裂渊](https://speedm.qq.com/zlkdatasys/data/maps/163.html)、[赤城红叶](https://speedm.qq.com/zlkdatasys/data/maps/153.html)、[一路向黔](https://speedm.qq.com/zlkdatasys/data/maps/118.html)、[踏雪寻春](https://speedm.qq.com/zlkdatasys/data/maps/205.html)、[秋名山](https://speedm.qq.com/zlkdatasys/data/maps/37.html)、[决战！雪山之巅](https://speedm.qq.com/zlkdatasys/data/maps/135.html)
@@ -300,7 +293,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <a id="arts" name="user-content-arts"></a>
 
-### 文艺
+### 🎨 文艺
 
 - **棋类：** 中国象棋、国际象棋、五子棋、斗兽棋、黑白棋，其中最擅长中国象棋。
 - **乐器：** 架子鼓、陶笛、口琴、非洲鼓、尤克里里；主要擅长架子鼓，已获得六级证书。
@@ -308,7 +301,7 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <a id="sports" name="user-content-sports"></a>
 
-### 运动
+### 🏃 运动
 
 - **足球：** 司职守门员，门线技术较强，脚下技术仍需提升。
 - **羽毛球：** 擅长网前小球与劈吊。
@@ -319,12 +312,12 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 <a id="contact" name="user-content-contact"></a>
 
-## 05 · 联系我
+## 05 📬 联系我
 
 有项目想法、课程交流或合作建议，欢迎通过以下方式联系我。也可以访问我的 [GitHub 主页](https://github.com/serendipitylin0731)。
 
-- **个人邮箱：** [serendipity_lin@sjtu.edu.cn](mailto:serendipity_lin@sjtu.edu.cn)
-- **云曦车队考核群 QQ：** 463317913
-- **微信：** srendipity_Lin0731（添加时请注明你是谁和来意）
+- ✉️ **个人邮箱：** [serendipity_lin@sjtu.edu.cn](mailto:serendipity_lin@sjtu.edu.cn)
+- 🏁 **云曦车队考核群 QQ：** 463317913
+- 💬 **微信：** srendipity_Lin0731（添加时请注明你是谁和来意）
 
 <p align="center"><a href="https://serendipitylin0731.github.io/">前往网页版主页 ↗</a> &nbsp; · &nbsp; <a href="#user-content-profile">回到顶部 ↑</a></p>
