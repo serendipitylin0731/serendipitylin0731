@@ -17,13 +17,13 @@
 
 ## 01 👋 About me
 
-I'm **Hanfeng Lin** (born July 31, 2007), a Computer Science and Technology student in the **[JOHN Class](https://jhc.sjtu.edu.cn/)** at [Zhiyuan College](https://zhiyuan.sjtu.edu.cn/), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/).
+I’m **Hanfeng Lin** (born July 31, 2007). I study Computer Science and Technology in the **[JOHN Class](https://jhc.sjtu.edu.cn/)** at [Zhiyuan College](https://zhiyuan.sjtu.edu.cn/), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/).
 
-I'm from Wenling, a small coastal city in Taizhou, Zhejiang, with plenty of good food. Guming (古茗) started there, and its “Universe Flagship Store” is there too. Wenling also has a Xin Rong Ji restaurant; the brand originated in Linhai, Taizhou. I currently live in Shanghai while studying.
+I now live in Shanghai. My hometown, Wenling, is a coastal city in Taizhou, Zhejiang, known for its food. Guming (古茗) started in Wenling, where its “Universe Flagship Store” stands today. Xin Rong Ji, founded in Linhai, also has a branch there.
 
-I enjoy turning problems from studying and everyday life into useful tools. My projects include a railway trip planner, a VS Code local judging extension, and course materials. I also work on teaching and school administration software designed for practical use in schools.
+Everyday needs often inspire my projects. I built Trajectory to plan rail journeys and CP Tester to run local tests on my code in VS Code. I also teach, share course materials, and develop software for school administration.
 
-I'm interested in thought puzzles, mathematics, and programming problems. I often explore them on my own and would love to share ideas and discuss them with others!
+I enjoy working through logic puzzles, math problems, and programming challenges on my own, then comparing approaches with others.
 
 <a id="journey" name="user-content-journey"></a>
 
@@ -132,10 +132,10 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 
 | Project | Overview |
 | :---: | :--- |
-| 📊<br />**[SJTU Canvas Yearly Report](https://github.com/serendipitylin0731/Canvas_Yearly_Report)** | Revisit courses, assignments and study time on a campus tour in a seven-page offline report. Unlock a yearly avatar and export a keepsake card. |
-| 🐷<br />**[Zhu Le Ge Zhu](https://github.com/serendipitylin0731/yanglegeyang)** | Match tiles offline on Android with random layouts, saved progress and custom tiles. Win a round to pick a sheep for your pasture. |
-| 📱<br />**[APK Preview](https://github.com/serendipitylin0731/apk_server)** | Install and run APKs from files or URLs in VS Code. The extension sets up Android, supports phone and tablet layouts, and handles taps, drags and navigation. |
-| 🧑‍🏫<br />**JOHN Class** | I’m a teaching assistant for [Programming and Data Structures](https://github.com/SJTUJohnClass) in Zhiyuan College’s 2026 JOHN Class. I manage [Gitlite, a hands-on Git project](https://github.com/SJTUJohnClass/gitlite). My lessons cover [divide and conquer, sorting](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf) and [search algorithms](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx). |
+| 📊<br />**[SJTU Canvas Yearly Report](https://github.com/serendipitylin0731/Canvas_Yearly_Report)** | A seven-page offline report that takes students on a campus tour of their year on Canvas. It covers courses, assignments, and study time, with a personal avatar and an exportable keepsake card. |
+| 🐷<br />**[Zhu Le Ge Zhu](https://github.com/serendipitylin0731/yanglegeyang)** | An offline tile-matching game for Android with randomized layouts, saved progress, and customizable tiles. After each win, players can choose a sheep to add to their pasture. |
+| 📱<br />**[APK Preview](https://github.com/serendipitylin0731/apk_server)** | A VS Code extension that installs and runs APKs from local files or URLs. It sets up Android automatically and supports phone and tablet layouts, taps, drags, and navigation. |
+| 🧑‍🏫<br />**JOHN Class** | I’m a teaching assistant for [Programming and Data Structures](https://github.com/SJTUJohnClass) in Zhiyuan College’s 2026 JOHN Class. I oversee [Gitlite](https://github.com/SJTUJohnClass/gitlite), a hands-on Git project. My sessions cover [divide and conquer, sorting](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf), and [search algorithms](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx). |
 | 🗓️<br />**Academic scheduling** | I build and customize scheduling templates for schools. The code is not yet public. [Email me](mailto:serendipity_lin@sjtu.edu.cn) for details. |
 
 <a id="extensions" name="user-content-extensions"></a>
@@ -144,7 +144,7 @@ I'm interested in thought puzzles, mathematics, and programming problems. I ofte
 <summary><strong>🧩 VS Code extensions</strong></summary>
 
 **[Shit Code Detector](https://github.com/serendipitylin0731/shit-code_detector)**<br />
-A code style checker I built for VS Code. It analyzes the current project, active file, or an HTTPS Git repository. Local rules and optional AI review produce a 0–9 score, with file filters, traceable issues, and report export.
+I built this VS Code extension to assess code style in a project, an open file, or a Git repository over HTTPS. Local checks and optional AI review produce a score from 0 to 9. Users can filter rules and files, trace issues to their source, and export reports.
 
 **[Markdown Preview & Compiler](https://github.com/serendipitylin0731/markdown_preview-compiler)**<br />
 An independently developed VS Code Markdown extension with source editing, split preview, WYSIWYG editing, side-by-side PDF preview, and PDF export.
@@ -153,7 +153,7 @@ An independently developed VS Code Markdown extension with source editing, split
 An independently developed VS Code extension showing Codex quota for the five-hour and seven-day windows in the status bar and Explorer, with reset details, usage rings, and automatic or manual refresh.
 
 **CP Tester · VS Code local judge extension** · [Linux](https://github.com/serendipitylin0731/CP_Tester_Linux) / [Windows](https://github.com/serendipitylin0731/CP_Tester_Windows)<br />
-An independently developed VS Code local judge for C, C++, and Python. Add cases manually or import `.in` / `.out` files in batches, set time and memory limits, and inspect each case’s verdict and resource usage (Nailong approves, just kidding).
+I built this VS Code extension to test C, C++, and Python solutions locally. It supports manual test cases, batch imports of `.in` / `.out` files, and time and memory limits. Each result shows the verdict, runtime, and memory usage.
 
 </details>
 
@@ -163,22 +163,22 @@ An independently developed VS Code local judge for C, C++, and Python. Add cases
 <summary><strong>🖥️ Software</strong></summary>
 
 **[YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming)**<br />
-A team management site for QQ Speed Mobile with roster approvals, random track draws, weekly challenge voting and rankings, match scoring, and PNG race reports.
+A management site for QQ Speed Mobile teams. Organizers can manage rosters, review applications, filter and draw tracks, run weekly challenge polls, track rankings, score matches, and export PNG race reports.
 
 **[YingPet Studio](https://github.com/serendipitylin0731/desktop_pet)**<br />
-A Windows studio that turns portraits into animated chibi desktop pets. Create action frames and outfit transitions, preview them on a timeline, and manage the pet from the system tray.
+A Windows app for turning portraits into animated chibi desktop pets. Creators can design movements and outfit changes frame by frame and preview them on a timeline. Pets support random actions and system tray controls.
 
 **[Sunson Online Judge](https://github.com/serendipitylin0731/Sunson_Online_Judge)**<br />
-A LAN-based Python 3 online judge for IT teaching, with problem banks, classroom practice, assignments, contests, class and user management, test-case judging, and an offline teacher-side problem inspector.
+A Python 3 judging platform for local school networks. Teachers can manage classes, users, and problems, organize exercises, assignments, and contests, and verify problems offline. The platform grades submissions by test case.
 
 **[Canvas Helper for SJTU](https://github.com/serendipitylin0731/Canvas_helper_for_SJTU)**<br />
-An Android, web, and Windows client for SJTU students that combines Canvas tasks with academic timetables and grades. It supports material previews, lecture recordings, assignment submission, deadline reminders, and a course AI assistant.
+An Android, Windows, and web client for SJTU students that brings together Canvas tasks, class schedules, and grades. Students can preview materials, watch lectures, submit assignments, get deadline reminders, and use an AI course assistant.
 
 **[EvidenceFlow](https://github.com/serendipitylin0731/meeting_listener)**<br />
 A meeting recording and AI minutes tool with audio upload, live capture, transcript correction, meeting Q&A, read-only sharing, and Word or Markdown export. An entry in Alipay PAYATHON 2026.
 
 **[ReDoc](https://github.com/serendipitylin0731/ReDoc)**<br />
-A local-first workspace for course materials and traceable notes, with previews, source-linked excerpts, text recognition, and export. An entry in the 2026 Qoder College Creativity Competition.
+A local-first workspace for course materials and notes. Readers can preview documents, extract text, jump from excerpts to their sources, and export notes. Entered in the 2026 Qoder College Creativity Competition.
 
 **[Shizi](https://github.com/serendipitylin0731/everything_to_text)**<br />
 An Android and browser tool for recognizing Chinese and English text from photos or selected images, editing the results, and exporting Markdown, Word, or PDF.
@@ -190,16 +190,16 @@ A Windows screenshot-to-Markdown and problem-solving tool. It captures a selecte
 A local QQ Speed library and event manager with track and car catalogs, pool filters, a random wheel, match scoring, and saved results. Data stays local and can be backed up.
 
 **[Hello! Codex](https://github.com/serendipitylin0731/Hello-Codex)**<br />
-An independently developed Windows Codex quota launcher for ChatGPT Plus. It reads the five-hour window through the local App Server, schedules tasks across configurable daily active periods, and offers confirmed manual sending, tray operation, startup with Windows, and duplicate prevention.
+I built this Windows launcher for Codex on ChatGPT Plus. It reads the five-hour quota and reset time from the local App Server. Tasks run on a daily schedule or after manual confirmation. The launcher can start with Windows, run in the system tray, and prevent duplicate submissions within a quota window.
 
 **[Zhiye · Course TA](https://github.com/serendipitylin0731/TA_agent)**<br />
-A web-based course assistant prototype for SJTU teachers and students, with course and material management, course search, and answers linked to source materials. An entry in SJTU’s “Jiao Wo Chuang” agent competition.
+A web-based course assistant prototype for SJTU. Instructors create courses and manage materials. Students can search those materials, ask questions, and check sources. Entered in SJTU’s “Jiao Wo Chuang” agent competition.
 
 **[“3820” Knowledge Assistant and Strategic Analysis Platform](https://github.com/serendipitylin0731/3820_agent)**<br />
-Second prize in the China Association for Educational Technology’s “AI+Education” Innovative Application Skills Competition. It supports teaching the Introduction to Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era course. Centered on Fuzhou’s “3820” strategic initiative, it provides sourced Q&A, indicator queries, spatial analysis, and direct search of existing materials.
+This teaching platform explores Fuzhou’s “3820” initiative for the course Introduction to Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era. It supports document search, answers with citations, indicator queries, and spatial analysis. It won second prize in the China Association for Educational Technology’s “AI+Education” Innovative Application Skills Competition.
 
 **[Trajectory · Railway Trip Planner](https://github.com/serendipitylin0731/better_ticket_planner_for_12306)**<br />
-An independently developed Web and Android railway planner with multiple departure and arrival groups and ordered via stops. It queries real 12306 trains, supports up to three transfers, and separates direct and connecting results. Static timetables only aid search.
+I built this rail planner for the web and Android. Travelers can specify sets of origin and destination stations, order intermediate stops, and search 12306 by date. Results separate direct trains from trips with up to three transfers. Community timetables only help narrow the search.
 
 **[Teacher Attendance and Salary Statistics Program](https://github.com/serendipitylin0731/Salary_Computing)**<br />
 A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class attendance sheets in batches, checks session counts, flags data errors, and helps correct teacher names. It previews allowance totals after validation and exports an Excel salary sheet.
@@ -235,9 +235,9 @@ A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class
 </table>
 </div>
 
-I wrote the [Beginner Computing Guides](https://github.com/serendipitylin0731/Instuction) to introduce Markdown, LaTeX, regular expressions, Mermaid, Git, and WSL. Follow them step by step or read them directly on GitHub as quick references.
+I wrote the [Beginner Computing Guides](https://github.com/serendipitylin0731/Instuction) to introduce Markdown, LaTeX, regular expressions, Mermaid, Git, and WSL. The guides are available on GitHub for step-by-step learning and quick reference.
 
-My [Documents repository](https://github.com/serendipitylin0731/Documents) collects presentation slides, posters, research articles, and materials for high school students. Feel free to use them as a reference.
+My [Documents repository](https://github.com/serendipitylin0731/Documents) collects presentation slides, posters, research articles, and study materials for high school students.
 
 <a id="tools" name="user-content-tools"></a>
 
@@ -261,7 +261,7 @@ My [Documents repository](https://github.com/serendipitylin0731/Documents) colle
 
 ## 04 🌙 Beyond code
 
-Beyond coding, I devote time to games, board games, music, and sports.
+Outside of programming, I enjoy racing games, board games, music, and sports.
 
 <table width="100%">
   <tr>
@@ -275,31 +275,31 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 ### 🎮 Games
 
-- **QQ Speed** · UID `44758614`, iOS/QQ account, and a member of the [Yunxi team](https://www.douyin.com/user/MS4wLjABAAAA5cQxzhgNTyrF6Nzu1o-rQjxXcQnFDkVfGVZofKXqukvKc4JqRauw4z-jXmtkR6JV). I have stayed above 1,000 points in the Racing God rank for multiple seasons and actively serve as a team examiner. My account has the full T-series and league lineup; I have experience organizing competitions and am familiar with the S-League.
+- **QQ Speed** · UID `44758614` · iOS / QQ · [Yunxi team](https://www.douyin.com/user/MS4wLjABAAAA5cQxzhgNTyrF6Nzu1o-rQjxXcQnFDkVfGVZofKXqukvKc4JqRauw4z-jXmtkR6JV). I’ve held Racing God rank with over 1,000 points across multiple seasons. I help run team tryouts and races, and follow the S-League. My collection includes every T-series and league car.
 
   - 👑 **My strongest tracks** &nbsp; [Utopia](https://speedm.qq.com/zlkdatasys/data/maps/165.html) · [Soulrift](https://speedm.qq.com/zlkdatasys/data/maps/190.html) · [The Circular City of Troy](https://speedm.qq.com/zlkdatasys/data/maps/158.html) · [Titan’s Peak](https://speedm.qq.com/zlkdatasys/data/maps/173.html)
   - 🗺️ **Favorite tracks** &nbsp; [Mars Base](https://speedm.qq.com/zlkdatasys/data/maps/185.html) · [Mountains and Seas of Fujian](https://speedm.qq.com/zlkdatasys/data/maps/180.html) · [Snow Chasm](https://speedm.qq.com/zlkdatasys/data/maps/163.html) · [Crimson Leaves Town](https://speedm.qq.com/zlkdatasys/data/maps/153.html) · [All the way to Qian](https://speedm.qq.com/zlkdatasys/data/maps/118.html) · [Spring’s Footsteps](https://speedm.qq.com/zlkdatasys/data/maps/205.html) · [Scenic Hills](https://speedm.qq.com/zlkdatasys/data/maps/37.html) · [Decisive Battle! Top of Snow Mountain](https://speedm.qq.com/zlkdatasys/data/maps/135.html)
 
-- **Peacekeeper Elite** · I have reached high-star Ace rank for several consecutive seasons. I primarily lead the squad and can also drive or snipe; I enjoy the classic Island and Valley maps. In Superpower Showdown, I mainly play Phantom Hunter (幻影猎手) and Lightning Vanguard (闪电尖兵), while filling in as Dimensional Geek (次元极客) or Combat Medic (战地医师) when needed. My squad has placed in the top three of online competitions multiple times.
-- **Minecraft** · I enjoy redstone and have experience in technical survival and building. I focus on designing practical redstone machines, as well as visually appealing bases and machinery.
-- **Other games and esports** · I also play Clash Royale, Honor of Kings, Arknights, and CS:GO, and follow QQ Speed, Honor of Kings, PUBG, and CS:GO leagues.
+- **Peacekeeper Elite** · I’ve reached high-star Ace in consecutive seasons and placed in the top three in several online squad tournaments. I usually lead the squad and can also drive or snipe. My favorite classic maps are Island and Valley. In Superpower Showdown, I play Phantom Hunter (幻影猎手) or Lightning Vanguard (闪电尖兵), switching to Dimensional Geek (次元极客) or Combat Medic (战地医师) as needed.
+- **Minecraft** · I enjoy building redstone circuits and automating tasks in survival mode. I design simple, practical machines that fit the architecture of my base.
+- **Other games and esports** · I also play Clash Royale, Honor of Kings, Arknights, and CS:GO. I follow the competitive leagues for QQ Speed, Honor of Kings, PUBG, and CS:GO.
 
 <a id="arts" name="user-content-arts"></a>
 
 ### 🎨 Arts and hobbies
 
-- **Board games:** Chinese chess, international chess, Gomoku, Jungle chess, and Reversi. Chinese chess is my strongest.
-- **Instruments:** Drum kit, ocarina, harmonica, African drum, and ukulele. Drums are my main instrument, and I have earned a Level 6 certificate.
-- **Other interests:** Calligraphy, fuse beads, Rubik's Cubes, and food, among others.
+- **Board games:** Chinese chess is my strongest game. I also play chess, Gomoku, Jungle, and Reversi.
+- **Instruments:** I hold a Level 6 certificate in drum kit performance. I also play the ocarina, harmonica, African drums, and ukulele.
+- **Other interests:** I enjoy calligraphy, fuse bead art, Rubik’s Cubes, and exploring local cuisines.
 
 <a id="sports" name="user-content-sports"></a>
 
 ### 🏃 Sports
 
-- **Football:** I play goalkeeper; my goal-line skills are stronger, while my footwork remains an area for improvement.
-- **Badminton:** I am good at net shots and sliced drop shots.
-- **Pickleball:** Third place in a course double-elimination tournament.
-- **Table tennis:** I have studied it for years. In a primary-school league, I reached the top eight with my team and the individual top four in Wenling.
+- **Football:** I’m a goalkeeper with strong goal-line reflexes and room to improve my footwork.
+- **Badminton:** I specialize in net shots and sliced drops.
+- **Pickleball:** I placed third in my class’s double-elimination tournament.
+- **Table tennis:** I trained for several years. In Wenling’s primary school league, I reached the individual semifinals and the team quarterfinals.
 
 <img src="./assets/airmail.svg" width="100%" alt="" />
 
@@ -307,10 +307,10 @@ Beyond coding, I devote time to games, board games, music, and sports.
 
 ## 05 📬 Get in touch
 
-Have a project idea, want to discuss a course, or interested in collaborating? Reach me through any of the following channels. You can also visit my [GitHub profile](https://github.com/serendipitylin0731).
+I welcome questions about my projects and courses, as well as ideas for collaboration. You can also visit my [GitHub profile](https://github.com/serendipitylin0731).
 
 - ✉️ **Email:** [serendipity_lin@sjtu.edu.cn](mailto:serendipity_lin@sjtu.edu.cn)
-- 🏁 **Yunxi team assessment QQ group:** 463317913
-- 💬 **WeChat:** srendipity_Lin0731 (please say who you are and why you're reaching out when adding me)
+- 🏁 **QQ group for Yunxi team tryouts:** 463317913
+- 💬 **WeChat:** srendipity_Lin0731 (please include your name and the reason for your request)
 
 <p align="center"><a href="https://serendipitylin0731.github.io/?lang=en">Visit the website ↗</a> &nbsp; · &nbsp; <a href="#user-content-profile">Back to top ↑</a></p>
