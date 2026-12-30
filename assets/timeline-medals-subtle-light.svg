@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 565" lang="zh">
-  <title>学习经历与竞赛获奖时间轴</title>
-  <desc>学校以连续线段表示在校时间：2013.09 至 2019.06 温岭市城东小学；2019.09 至 2022.06 台州椒江北书学校；2022.09 至 2025.06 台州市书生中学；2025.09 至今上海交通大学致远学院。获奖节点：2023.09 全国中学生奥林匹克数学竞赛三等奖；2024.03 台州市数学、物理、信息学竞赛一等奖及化学竞赛二等奖；2024.09 全国中学生物理竞赛三等奖；2025.11 全国大学生数学竞赛三等奖；2026.10 中国教育技术协会“AI+教育”创新应用技能大赛二等奖；2026.11 中国电信星辰杯高校AI算子开发挑战赛一等奖。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 770" lang="zh">
+  <title>成长足迹</title>
+  <desc>学校以连续线段表示在校时间：2013.09 至 2019.06 温岭市城东小学；2019.09 至 2022.06 台州椒江北书学校；2022.09 至 2025.06 台州市书生中学；2025.09 至今上海交通大学致远学院。获奖节点：2023.09 全国中学生奥林匹克数学竞赛三等奖；2024.03 台州市数学、物理、信息学竞赛一等奖及化学竞赛二等奖；2024.09 全国中学生物理竞赛三等奖；2025.11 全国大学生数学竞赛三等奖；2026.10 中国教育技术协会“AI+教育”创新应用技能大赛二等奖；2026.11 中国电信星辰杯高校AI算子开发挑战赛一等奖。2026.12 开发书生中学 Online Judge、上海交通大学 2026 Canvas 年度学习报告，开发并管理云曦车队主页。</desc>
   <style>
     :root {color-scheme:only light;user-select:none;cursor:grab}
     :root:active {cursor:grabbing}
     text {font-family:Inter,Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
     a {cursor:pointer;transition:color .2s;fill:currentColor}
     a:hover,a:focus-visible {color:#865320}
-    a:hover rect,a:focus-visible rect {fill:currentColor;fill-opacity:.09}
+    a:hover rect:not(.project),a:focus-visible rect:not(.project) {fill:currentColor;fill-opacity:.09}
+    a:is(:hover,:focus-visible) .project {stroke-opacity:1;stroke-width:2.5;fill-opacity:1}
     .date,.month {font-family:ui-monospace,Consolas,monospace;letter-spacing:.4px}
     .date {fill:#485f83;font-size:19px}
     .month {font-size:22px;font-weight:600}
@@ -23,9 +24,9 @@
     <radialGradient id="dawn"><stop stop-color="#245ea1" stop-opacity=".37"/><stop offset="1" stop-color="#245ea1" stop-opacity="0"/></radialGradient>
   </defs>
   <g aria-hidden="true">
-    <rect width="1700" height="565" fill="url(#sky)"/>
+    <rect width="1700" height="770" fill="url(#sky)" fill-opacity="1"/>
     <ellipse cx="193" cy="500" rx="464" ry="320" fill="url(#dawn)"/>
-    <g fill="#2456a0" opacity=".42"><circle cx="1478" cy="71" r="1.5"/><circle cx="1097" cy="107" r="0.7"/><circle cx="793" cy="453" r="0.7"/><circle cx="1401" cy="521" r="1"/><circle cx="1198" cy="270" r="1.5"/><circle cx="1124" cy="274" r="1"/><circle cx="1572" cy="125" r="1.5"/><circle cx="823" cy="13" r="1"/><circle cx="1674" cy="216" r="1"/><circle cx="1691" cy="346" r="1"/><circle cx="1377" cy="430" r="1"/><circle cx="1633" cy="512" r="1.5"/><circle cx="247" cy="315" r="1"/><circle cx="652" cy="468" r="1"/><circle cx="103" cy="64" r="1"/><circle cx="738" cy="98" r="0.7"/><circle cx="453" cy="524" r="1"/><circle cx="111" cy="321" r="1.5"/><circle cx="1323" cy="332" r="1.5"/><circle cx="302" cy="322" r="1.5"/><circle cx="554" cy="83" r="1"/><circle cx="936" cy="497" r="1.5"/><circle cx="368" cy="296" r="1.5"/><circle cx="590" cy="168" r="0.7"/><circle cx="1355" cy="324" r="1"/><circle cx="841" cy="240" r="1"/><circle cx="1429" cy="302" r="1"/><circle cx="131" cy="452" r="1.5"/><circle cx="1331" cy="343" r="1.5"/><circle cx="1192" cy="330" r="1"/><circle cx="1317" cy="49" r="1.5"/><circle cx="1604" cy="264" r="1.5"/><circle cx="911" cy="151" r="1"/><circle cx="302" cy="372" r="1.5"/><circle cx="1469" cy="547" r="1.5"/><circle cx="1291" cy="501" r="1.5"/><circle cx="1228" cy="490" r="1.5"/><circle cx="1678" cy="288" r="0.7"/><circle cx="1359" cy="106" r="1.5"/><circle cx="548" cy="311" r="1.5"/><circle cx="1440" cy="348" r="1.5"/><circle cx="162" cy="461" r="1"/><circle cx="1130" cy="78" r="0.7"/><circle cx="1611" cy="242" r="0.7"/><circle cx="816" cy="176" r="0.7"/><circle cx="377" cy="105" r="1"/><circle cx="538" cy="167" r="1"/><circle cx="928" cy="499" r="1.5"/><circle cx="97" cy="560" r="1"/><circle cx="1493" cy="30" r="1.5"/><circle cx="570" cy="199" r="1.5"/><circle cx="606" cy="285" r="1"/><circle cx="1106" cy="161" r="0.7"/><circle cx="41" cy="390" r="1"/><circle cx="638" cy="260" r="1.5"/><circle cx="225" cy="115" r="0.7"/><circle cx="544" cy="172" r="1.5"/><circle cx="1414" cy="96" r="1"/><circle cx="149" cy="180" r="1"/><circle cx="612" cy="255" r="1.5"/><circle cx="332" cy="525" r="0.7"/><circle cx="451" cy="7" r="0.7"/><circle cx="892" cy="328" r="1"/><circle cx="300" cy="445" r="1"/><circle cx="1401" cy="543" r="1"/><circle cx="1410" cy="528" r="0.7"/><circle cx="1414" cy="388" r="1"/><circle cx="770" cy="296" r="0.7"/><circle cx="76" cy="156" r="1"/><circle cx="1247" cy="94" r="1"/><circle cx="846" cy="420" r="1.5"/><circle cx="1583" cy="307" r="1"/><circle cx="215" cy="121" r="1"/><circle cx="1250" cy="460" r="1.5"/><circle cx="406" cy="275" r="0.7"/><circle cx="1124" cy="376" r="1.5"/><circle cx="621" cy="408" r="1.5"/><circle cx="1367" cy="317" r="1"/><circle cx="421" cy="167" r="1"/><circle cx="559" cy="357" r="1"/><circle cx="1566" cy="34" r="1"/><circle cx="527" cy="561" r="1.5"/><circle cx="1030" cy="266" r="1.5"/><circle cx="369" cy="47" r="1.5"/><circle cx="568" cy="352" r="1"/><circle cx="1027" cy="359" r="1"/><circle cx="154" cy="43" r="1.5"/><circle cx="410" cy="354" r="1.5"/><circle cx="92" cy="561" r="1.5"/><circle cx="1049" cy="338" r="1.5"/><circle cx="1466" cy="257" r="1.5"/><circle cx="1581" cy="149" r="0.7"/><circle cx="822" cy="492" r="1.5"/><circle cx="534" cy="370" r="1.5"/><circle cx="1235" cy="174" r="1"/><circle cx="990" cy="393" r="0.7"/><circle cx="1169" cy="509" r="0.7"/><circle cx="1104" cy="506" r="1.5"/><circle cx="1242" cy="491" r="0.7"/><circle cx="998" cy="497" r="1"/><circle cx="594" cy="440" r="0.7"/><circle cx="1313" cy="495" r="1.5"/><circle cx="1498" cy="499" r="0.7"/><circle cx="1671" cy="469" r="0.7"/><circle cx="1567" cy="345" r="1.5"/><circle cx="375" cy="228" r="0.7"/><circle cx="1253" cy="372" r="1"/><circle cx="673" cy="230" r="0.7"/><circle cx="150" cy="320" r="1"/><circle cx="1619" cy="329" r="1.5"/><circle cx="1687" cy="179" r="1"/><circle cx="1256" cy="6" r="1"/><circle cx="27" cy="207" r="0.7"/><circle cx="181" cy="96" r="1.5"/><circle cx="411" cy="462" r="0.7"/><circle cx="1355" cy="228" r="1"/><circle cx="905" cy="239" r="0.7"/><circle cx="812" cy="376" r="0.7"/><circle cx="1495" cy="62" r="1.5"/><circle cx="35" cy="562" r="0.7"/><circle cx="304" cy="119" r="1.5"/><circle cx="458" cy="221" r="1"/><circle cx="1388" cy="60" r="1"/><circle cx="482" cy="176" r="1.5"/><circle cx="1034" cy="472" r="1"/><circle cx="515" cy="104" r="0.7"/><circle cx="794" cy="517" r="0.7"/><circle cx="39" cy="45" r="1.5"/><circle cx="115" cy="11" r="1.5"/><circle cx="306" cy="541" r="1"/><circle cx="393" cy="462" r="0.7"/><circle cx="1492" cy="95" r="1"/><circle cx="815" cy="356" r="1"/><circle cx="341" cy="342" r="1"/><circle cx="1215" cy="248" r="0.7"/><circle cx="1361" cy="407" r="0.7"/><circle cx="98" cy="489" r="1.5"/><circle cx="322" cy="54" r="0.7"/><circle cx="473" cy="372" r="1.5"/><circle cx="541" cy="205" r="1.5"/><circle cx="1684" cy="14" r="0.7"/><circle cx="116" cy="145" r="0.7"/><circle cx="557" cy="189" r="1"/><circle cx="1583" cy="464" r="1.5"/><circle cx="1091" cy="146" r="1.5"/><circle cx="151" cy="415" r="1.5"/><circle cx="688" cy="411" r="0.7"/><circle cx="752" cy="49" r="0.7"/><circle cx="945" cy="117" r="0.7"/><circle cx="1611" cy="50" r="1.5"/></g>
+    <g fill="#2456a0" opacity=".42"><circle cx="1478" cy="71" r="1.5"/><circle cx="1097" cy="107" r="0.7"/><circle cx="793" cy="453" r="0.7"/><circle cx="1401" cy="521" r="1"/><circle cx="1198" cy="270" r="1.5"/><circle cx="1124" cy="274" r="1"/><circle cx="1572" cy="125" r="1.5"/><circle cx="823" cy="13" r="1"/><circle cx="1674" cy="216" r="1"/><circle cx="1691" cy="346" r="1"/><circle cx="1377" cy="430" r="1"/><circle cx="1633" cy="512" r="1.5"/><circle cx="247" cy="315" r="1"/><circle cx="652" cy="468" r="1"/><circle cx="103" cy="64" r="1"/><circle cx="738" cy="98" r="0.7"/><circle cx="453" cy="524" r="1"/><circle cx="111" cy="746" r="1"/><circle cx="1490" cy="661" r="1"/><circle cx="1428" cy="151" r="1"/><circle cx="1285" cy="277" r="1.5"/><circle cx="1233" cy="83" r="1"/><circle cx="936" cy="637" r="1"/><circle cx="1461" cy="184" r="1"/><circle cx="1386" cy="295" r="1.5"/><circle cx="337" cy="155" r="1.5"/><circle cx="648" cy="420" r="1"/><circle cx="480" cy="455" r="1.5"/><circle cx="1132" cy="302" r="1"/><circle cx="131" cy="452" r="1.5"/><circle cx="1331" cy="343" r="1.5"/><circle cx="1192" cy="567" r="1"/><circle cx="552" cy="658" r="0.7"/><circle cx="1506" cy="650" r="1"/><circle cx="1498" cy="455" r="1.5"/><circle cx="303" cy="421" r="0.7"/><circle cx="745" cy="709" r="1.5"/><circle cx="1094" cy="652" r="1.5"/><circle cx="1003" cy="657" r="1.5"/><circle cx="1603" cy="490" r="1.5"/><circle cx="1678" cy="288" r="0.7"/><circle cx="1359" cy="106" r="1.5"/><circle cx="548" cy="311" r="1.5"/><circle cx="1440" cy="348" r="1.5"/><circle cx="162" cy="461" r="1"/><circle cx="1130" cy="78" r="0.7"/><circle cx="1611" cy="736" r="1.5"/><circle cx="1212" cy="726" r="0.7"/><circle cx="506" cy="408" r="1.5"/><circle cx="352" cy="222" r="0.7"/><circle cx="211" cy="299" r="1"/><circle cx="335" cy="475" r="1"/><circle cx="999" cy="593" r="0.7"/><circle cx="1326" cy="560" r="1"/><circle cx="1493" cy="594" r="1.5"/><circle cx="1191" cy="30" r="1.5"/><circle cx="570" cy="199" r="1.5"/><circle cx="606" cy="285" r="1"/><circle cx="1106" cy="617" r="0.7"/><circle cx="303" cy="20" r="1"/><circle cx="919" cy="319" r="1"/><circle cx="1378" cy="112" r="0.7"/><circle cx="240" cy="272" r="0.7"/><circle cx="1437" cy="707" r="1.5"/><circle cx="1462" cy="96" r="1"/><circle cx="149" cy="180" r="1"/><circle cx="612" cy="717" r="0.7"/><circle cx="1457" cy="166" r="1.5"/><circle cx="285" cy="225" r="1.5"/><circle cx="15" cy="19" r="1"/><circle cx="1357" cy="328" r="1"/><circle cx="300" cy="445" r="1"/><circle cx="1401" cy="543" r="1"/><circle cx="1410" cy="528" r="0.7"/><circle cx="1414" cy="388" r="1"/><circle cx="770" cy="296" r="0.7"/><circle cx="76" cy="156" r="1"/><circle cx="1247" cy="747" r="0.7"/><circle cx="744" cy="423" r="1"/><circle cx="1481" cy="307" r="1"/><circle cx="215" cy="121" r="1"/><circle cx="1250" cy="633" r="1.5"/><circle cx="920" cy="587" r="0.7"/><circle cx="550" cy="207" r="1.5"/><circle cx="752" cy="732" r="1"/><circle cx="816" cy="643" r="1.5"/><circle cx="635" cy="293" r="0.7"/><circle cx="1232" cy="167" r="1"/><circle cx="559" cy="357" r="1"/><circle cx="1566" cy="34" r="1"/><circle cx="527" cy="725" r="1.5"/><circle cx="1151" cy="515" r="1.5"/><circle cx="533" cy="525" r="0.7"/><circle cx="94" cy="712" r="1"/><circle cx="1184" cy="352" r="1"/><circle cx="1027" cy="359" r="1"/><circle cx="154" cy="43" r="1.5"/><circle cx="410" cy="636" r="1"/><circle cx="1424" cy="46" r="1.5"/><circle cx="1122" cy="537" r="1.5"/><circle cx="1410" cy="338" r="1.5"/><circle cx="1466" cy="732" r="1"/><circle cx="1400" cy="149" r="0.7"/><circle cx="822" cy="492" r="1.5"/><circle cx="534" cy="660" r="1"/><circle cx="1154" cy="617" r="1.5"/><circle cx="1518" cy="174" r="1"/><circle cx="990" cy="393" r="0.7"/><circle cx="1169" cy="509" r="0.7"/><circle cx="1104" cy="506" r="1.5"/><circle cx="1242" cy="491" r="0.7"/><circle cx="998" cy="497" r="1"/><circle cx="594" cy="440" r="0.7"/><circle cx="1313" cy="495" r="1.5"/><circle cx="1498" cy="499" r="0.7"/><circle cx="1671" cy="469" r="0.7"/><circle cx="1567" cy="717" r="1"/><circle cx="1067" cy="187" r="0.7"/><circle cx="169" cy="626" r="1"/><circle cx="751" cy="336" r="1.5"/><circle cx="460" cy="245" r="0.7"/><circle cx="1291" cy="647" r="1"/><circle cx="703" cy="329" r="1.5"/><circle cx="1687" cy="179" r="1"/><circle cx="1256" cy="6" r="1"/><circle cx="27" cy="677" r="0.7"/><circle cx="1579" cy="178" r="0.7"/><circle cx="1193" cy="96" r="1.5"/><circle cx="411" cy="462" r="0.7"/><circle cx="1355" cy="632" r="0.7"/><circle cx="869" cy="452" r="0.7"/><circle cx="137" cy="406" r="1"/><circle cx="318" cy="747" r="0.7"/><circle cx="1654" cy="579" r="0.7"/><circle cx="1124" cy="86" r="0.7"/><circle cx="238" cy="623" r="0.7"/><circle cx="1471" cy="221" r="1"/><circle cx="1388" cy="60" r="1"/><circle cx="482" cy="176" r="1.5"/><circle cx="1034" cy="472" r="1"/><circle cx="515" cy="628" r="1.5"/><circle cx="208" cy="64" r="1"/><circle cx="1034" cy="120" r="0.7"/><circle cx="91" cy="582" r="0.7"/><circle cx="23" cy="761" r="0.7"/><circle cx="1082" cy="494" r="0.7"/><circle cx="1380" cy="763" r="1"/><circle cx="275" cy="746" r="1.5"/><circle cx="1372" cy="684" r="1.5"/><circle cx="190" cy="487" r="1"/><circle cx="713" cy="362" r="0.7"/><circle cx="685" cy="414" r="1.5"/><circle cx="1379" cy="667" r="1.5"/><circle cx="496" cy="37" r="1.5"/><circle cx="814" cy="228" r="0.7"/><circle cx="978" cy="739" r="0.7"/><circle cx="109" cy="71" r="0.7"/><circle cx="745" cy="550" r="1"/><circle cx="411" cy="685" r="0.7"/><circle cx="196" cy="58" r="0.7"/><circle cx="135" cy="278" r="0.7"/><circle cx="1661" cy="325" r="1"/><circle cx="1606" cy="706" r="1.5"/><circle cx="292" cy="755" r="0.7"/><circle cx="1307" cy="415" r="1.5"/><circle cx="688" cy="411" r="0.7"/><circle cx="752" cy="49" r="0.7"/><circle cx="945" cy="117" r="0.7"/><circle cx="1611" cy="50" r="1.5"/><circle cx="525" cy="487" r="1.5"/><circle cx="1336" cy="120" r="0.7"/><circle cx="1101" cy="56" r="0.7"/><circle cx="1240" cy="548" r="1"/><circle cx="52" cy="53" r="1.5"/><circle cx="459" cy="15" r="1"/><circle cx="161" cy="565" r="1.5"/><circle cx="1057" cy="68" r="1"/><circle cx="329" cy="208" r="1"/><circle cx="192" cy="86" r="1"/><circle cx="1384" cy="272" r="1.5"/><circle cx="819" cy="109" r="1.5"/><circle cx="423" cy="323" r="0.7"/><circle cx="403" cy="418" r="1.5"/><circle cx="665" cy="727" r="1.5"/><circle cx="707" cy="607" r="0.7"/><circle cx="312" cy="665" r="1"/><circle cx="1463" cy="77" r="0.7"/><circle cx="512" cy="291" r="1.5"/><circle cx="36" cy="538" r="1"/><circle cx="174" cy="316" r="1"/><circle cx="386" cy="331" r="0.7"/><circle cx="352" cy="469" r="1.5"/><circle cx="1038" cy="343" r="1"/><circle cx="1569" cy="342" r="1"/><circle cx="1210" cy="158" r="0.7"/><circle cx="519" cy="601" r="0.7"/><circle cx="784" cy="183" r="1"/><circle cx="404" cy="68" r="0.7"/><circle cx="25" cy="107" r="1"/><circle cx="1425" cy="183" r="1.5"/><circle cx="1106" cy="488" r="0.7"/><circle cx="957" cy="514" r="1"/></g>
     <g stroke="#2456a0" fill="none" stroke-opacity=".23">
       <path d="M-15 74Q604-31 1270 26T1800 82 M-80 86Q768-69 1750 65" />
       <circle cx="190" cy="560" r="212"/>
@@ -131,8 +132,8 @@
 <text class="date" y="207">2025.09 — 至今</text></g>
 <path d="M30 246H229 M245 246H460 M476 246H1042 M1058 246H1670" stroke="url(#track)" stroke-linecap="round" stroke-width="5"/>
     <g fill="#152b54">
-      <animateMotion path="M30 246H1670" dur="9s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.04;.96;1" dur="9s" repeatCount="indefinite"/>
+      <animateMotion path="M30 246H1670" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.04;.96;1" dur="12s" repeatCount="indefinite"/>
       <circle r="12" opacity=".16"/><circle r="4"/>
     </g>
     <g color="#865320">
@@ -141,12 +142,12 @@
       <circle cy="246" r="12" fill="url(#card)" stroke="currentColor" stroke-width="1.5"/>
       <path fill="currentColor" d="M0 237Q1 245 9 246Q1 247 0 255Q-1 247-9 246Q-1 245 0 237"/>
       <circle cy="246" r="12" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0">
-        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="9s" begin="2.74s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="9s" begin="2.74s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="12s" begin="3.66s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="12s" begin="3.66s" repeatCount="indefinite"/>
       </circle>
       <circle cy="255" r="3.5" fill="currentColor" opacity="0">
-        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="9s" begin="2.74s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="9s" begin="2.74s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="12s" begin="3.66s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="12s" begin="3.66s" repeatCount="indefinite"/>
       </circle>
       <rect x="-97" y="312" width="194" height="228" rx="15" fill="url(#card)" fill-opacity=".9" stroke="currentColor" stroke-opacity=".36"/>
       <text class="month" y="352" fill="currentColor">2023.09</text>
@@ -158,7 +159,7 @@
         <circle r="12" fill="none" stroke="#fff" opacity=".6"/>
         <text y="5" font-size="15" font-weight="700" fill="#2c2d43">3</text>
         <path fill="#fff" opacity="0" d="M9-23Q10-11 19-10Q10-9 9 3Q8-9-1-10Q8-11 9-23">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="9s" begin="3.64s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="12s" begin="4.56s" repeatCount="indefinite"/>
         </path>
       </g>
     </g>
@@ -167,12 +168,12 @@
       <circle cy="246" r="12" fill="url(#card)" stroke="currentColor" stroke-width="1.5"/>
       <path fill="currentColor" d="M0 237Q1 245 9 246Q1 247 0 255Q-1 247-9 246Q-1 245 0 237"/>
       <circle cy="246" r="12" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0">
-        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="9s" begin="3.89s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="9s" begin="3.89s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="12s" begin="5.18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="12s" begin="5.18s" repeatCount="indefinite"/>
       </circle>
       <circle cy="255" r="3.5" fill="currentColor" opacity="0">
-        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="9s" begin="3.89s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="9s" begin="3.89s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="12s" begin="5.18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="12s" begin="5.18s" repeatCount="indefinite"/>
       </circle>
       <rect x="-97" y="312" width="194" height="228" rx="15" fill="url(#card)" fill-opacity=".9" stroke="currentColor" stroke-opacity=".36"/>
       <text class="month" y="352" fill="currentColor">2024.03</text>
@@ -184,14 +185,14 @@
         <circle r="12" fill="none" stroke="#fff" opacity=".6"/>
         <text y="5" font-size="15" font-weight="700" fill="#2c2d43">1</text>
         <path fill="#fff" opacity="0" d="M9-23Q10-11 19-10Q10-9 9 3Q8-9-1-10Q8-11 9-23">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="9s" begin="4.79s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="12s" begin="6.08s" repeatCount="indefinite"/>
         </path>
       </g><g transform="translate(19 508)">
         <circle r="15" fill="url(#rank-2)"/>
         <circle r="12" fill="none" stroke="#fff" opacity=".6"/>
         <text y="5" font-size="15" font-weight="700" fill="#2c2d43">2</text>
         <path fill="#fff" opacity="0" d="M9-23Q10-11 19-10Q10-9 9 3Q8-9-1-10Q8-11 9-23">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="9s" begin="4.97s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="12s" begin="6.26s" repeatCount="indefinite"/>
         </path>
       </g>
     </g>
@@ -200,12 +201,12 @@
       <circle cy="246" r="12" fill="url(#card)" stroke="currentColor" stroke-width="1.5"/>
       <path fill="currentColor" d="M0 237Q1 245 9 246Q1 247 0 255Q-1 247-9 246Q-1 245 0 237"/>
       <circle cy="246" r="12" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0">
-        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="9s" begin="5.03s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="9s" begin="5.03s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="12s" begin="6.70s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="12s" begin="6.70s" repeatCount="indefinite"/>
       </circle>
       <circle cy="255" r="3.5" fill="currentColor" opacity="0">
-        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="9s" begin="5.03s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="9s" begin="5.03s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="12s" begin="6.70s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="12s" begin="6.70s" repeatCount="indefinite"/>
       </circle>
       <rect x="-97" y="312" width="194" height="228" rx="15" fill="url(#card)" fill-opacity=".9" stroke="currentColor" stroke-opacity=".36"/>
       <text class="month" y="352" fill="currentColor">2024.09</text>
@@ -217,7 +218,7 @@
         <circle r="12" fill="none" stroke="#fff" opacity=".6"/>
         <text y="5" font-size="15" font-weight="700" fill="#2c2d43">3</text>
         <path fill="#fff" opacity="0" d="M9-23Q10-11 19-10Q10-9 9 3Q8-9-1-10Q8-11 9-23">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="9s" begin="5.93s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="12s" begin="7.60s" repeatCount="indefinite"/>
         </path>
       </g>
     </g>
@@ -226,12 +227,12 @@
       <circle cy="246" r="12" fill="url(#card)" stroke="currentColor" stroke-width="1.5"/>
       <path fill="currentColor" d="M0 237Q1 245 9 246Q1 247 0 255Q-1 247-9 246Q-1 245 0 237"/>
       <circle cy="246" r="12" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0">
-        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="9s" begin="6.17s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="9s" begin="6.17s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="12s" begin="8.22s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="12s" begin="8.22s" repeatCount="indefinite"/>
       </circle>
       <circle cy="255" r="3.5" fill="currentColor" opacity="0">
-        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="9s" begin="6.17s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="9s" begin="6.17s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="12s" begin="8.22s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="12s" begin="8.22s" repeatCount="indefinite"/>
       </circle>
       <rect x="-97" y="312" width="194" height="228" rx="15" fill="url(#card)" fill-opacity=".9" stroke="currentColor" stroke-opacity=".36"/>
       <text class="month" y="352" fill="currentColor">2025.11</text>
@@ -243,7 +244,7 @@
         <circle r="12" fill="none" stroke="#fff" opacity=".6"/>
         <text y="5" font-size="15" font-weight="700" fill="#2c2d43">3</text>
         <path fill="#fff" opacity="0" d="M9-23Q10-11 19-10Q10-9 9 3Q8-9-1-10Q8-11 9-23">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="9s" begin="7.07s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="12s" begin="9.12s" repeatCount="indefinite"/>
         </path>
       </g>
     </g>
@@ -252,12 +253,12 @@
       <circle cy="246" r="12" fill="url(#card)" stroke="currentColor" stroke-width="1.5"/>
       <path fill="currentColor" d="M0 237Q1 245 9 246Q1 247 0 255Q-1 247-9 246Q-1 245 0 237"/>
       <circle cy="246" r="12" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0">
-        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="9s" begin="7.31s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="9s" begin="7.31s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="12s" begin="9.75s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="12s" begin="9.75s" repeatCount="indefinite"/>
       </circle>
       <circle cy="255" r="3.5" fill="currentColor" opacity="0">
-        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="9s" begin="7.31s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="9s" begin="7.31s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="12s" begin="9.75s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="12s" begin="9.75s" repeatCount="indefinite"/>
       </circle>
       <rect x="-97" y="312" width="194" height="228" rx="15" fill="url(#card)" fill-opacity=".9" stroke="currentColor" stroke-opacity=".36"/>
       <text class="month" y="352" fill="currentColor">2026.10</text>
@@ -269,7 +270,7 @@
         <circle r="12" fill="none" stroke="#fff" opacity=".6"/>
         <text y="5" font-size="15" font-weight="700" fill="#2c2d43">2</text>
         <path fill="#fff" opacity="0" d="M9-23Q10-11 19-10Q10-9 9 3Q8-9-1-10Q8-11 9-23">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="9s" begin="8.21s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="12s" begin="10.65s" repeatCount="indefinite"/>
         </path>
       </g>
     </g>
@@ -278,12 +279,12 @@
       <circle cy="246" r="12" fill="url(#card)" stroke="currentColor" stroke-width="1.5"/>
       <path fill="currentColor" d="M0 237Q1 245 9 246Q1 247 0 255Q-1 247-9 246Q-1 245 0 237"/>
       <circle cy="246" r="12" fill="none" stroke="currentColor" stroke-width="1.7" opacity="0">
-        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="9s" begin="8.45s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="9s" begin="8.45s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="12;27;27" keyTimes="0;.18;1" dur="12s" begin="11.27s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.94;0;0" keyTimes="0;.04;.18;1" dur="12s" begin="11.27s" repeatCount="indefinite"/>
       </circle>
       <circle cy="255" r="3.5" fill="currentColor" opacity="0">
-        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="9s" begin="8.45s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="9s" begin="8.45s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="255;314;314" keyTimes="0;.1;1" dur="12s" begin="11.27s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;.92;0;0" keyTimes="0;.02;.08;.1;1" dur="12s" begin="11.27s" repeatCount="indefinite"/>
       </circle>
       <rect x="-97" y="312" width="194" height="228" rx="15" fill="url(#card)" fill-opacity=".9" stroke="currentColor" stroke-opacity=".36"/>
       <text class="month" y="352" fill="currentColor">2026.11</text>
@@ -295,10 +296,49 @@
         <circle r="12" fill="none" stroke="#fff" opacity=".6"/>
         <text y="5" font-size="15" font-weight="700" fill="#2c2d43">1</text>
         <path fill="#fff" opacity="0" d="M9-23Q10-11 19-10Q10-9 9 3Q8-9-1-10Q8-11 9-23">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="9s" begin="9.35s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.025;.1;1" dur="12s" begin="12.17s" repeatCount="indefinite"/>
         </path>
       </g>
     </g>
     </g>
+<g color="#046856">
+<path d="M34 576H1666" stroke="currentColor" opacity=".4" stroke-dasharray="4 6"/>
+          <g text-anchor="start" fill="currentColor" font-size="23" font-weight="700">
+            <text x="34" y="656">开发实践</text>
+            <text class="date" x="34" y="694">2026.12</text>
+          </g>
+<g transform="translate(514 670)">
+              <rect x="-222" y="-72" width="444" height="144" rx="17" fill="url(#card)" stroke="currentColor" stroke-opacity=".5"/>
+              <g transform="translate(-150 0)" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="-26" y="-21" width="52" height="41" rx="6"/>
+        <path d="M-26-10H26M-19-15H-17M-11-15H-9M-16-2L-9 4L-16 10M-3 10H12"/>
+        <path d="M8 10H14" stroke-width="4" class="beacon"/></g>
+              <path d="M-85-40V40" stroke="currentColor" opacity=".32"/>
+              <g transform="translate(63 0)" fill="#152b54" font-size="23" font-weight="600">
+<text y="-8.5">台州市书生中学</text>
+<text y="24.5">Online Judge</text>
+</g></g>
+<g transform="translate(978 670)">
+              <rect x="-222" y="-72" width="444" height="144" rx="17" fill="url(#card)" stroke="currentColor" stroke-opacity=".5"/>
+              <g transform="translate(-150 0)" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M-21-23H8L21-10V23H-21ZM8-23V-10H21M-12-10H-4"/>
+        <path d="M-11 14V6M0 14V-2M11 14V2" stroke-width="5">
+          <animate attributeName="stroke-dasharray" values="18 0;18 0;2 16;18 0" dur="4s" repeatCount="indefinite"/>
+        </path></g>
+              <path d="M-85-40V40" stroke="currentColor" opacity=".32"/>
+              <g transform="translate(63 0)" fill="#152b54" font-size="23" font-weight="600">
+<text y="-25">上海交通大学</text>
+<text y="8">2026 Canvas</text>
+<text y="41">年度学习报告</text>
+</g></g>
+<g transform="translate(1442 670)">
+              <rect x="-222" y="-72" width="444" height="144" rx="17" fill="url(#card)" stroke="currentColor" stroke-opacity=".5"/>
+              <g transform="translate(-150 0)" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M-22 24V-20Q-10-27 2-20T26-20V6Q14 13 2 6T-22 6"/>
+        <path d="M-22-20Q-16-24-10-23V-10Q-16-11-22-7ZM-10-10Q-4-11 2-7V6Q-4 2-10 3Z
+                 M2-20Q8-16 14-17V-4Q8-3 2-7ZM14-4Q20-3 26-7V6Q20 10 14 9Z"
+              fill="currentColor" stroke="none" class="beacon"/></g>
+              <path d="M-85-40V40" stroke="currentColor" opacity=".32"/>
+              <g transform="translate(63 0)" fill="#152b54" font-size="23" font-weight="600">
+<text y="-8.5">云曦车队</text>
+<text y="24.5">主页开发与管理</text>
+</g></g></g>
   </g>
 </svg>

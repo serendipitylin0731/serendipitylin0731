@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#user-content-about">About</a> &nbsp;·&nbsp; <a href="#user-content-journey">Journey</a> &nbsp;·&nbsp; <a href="#user-content-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content-beyond">Beyond code</a> &nbsp;·&nbsp; <a href="#user-content-contact">Contact</a>
+  <a href="#user-content-about">About</a> &nbsp;·&nbsp; <a href="#user-content-journey">Milestones</a> &nbsp;·&nbsp; <a href="#user-content-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content-beyond">Beyond code</a> &nbsp;·&nbsp; <a href="#user-content-contact">Contact</a>
 </p>
 
 <a id="about" name="user-content-about"></a>
@@ -27,19 +27,19 @@ I enjoy working through logic puzzles, math problems, and programming challenges
 
 <a id="journey" name="user-content-journey"></a>
 
-## 02 🎓 Education and awards
+## 02 🎓 Milestones
 
 <p align="center">
   <a href="https://serendipitylin0731.github.io/?lang=en#journey">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-medals-subtle-en-light.svg" />
-      <img src="./assets/timeline-medals-subtle-en-dark.svg" alt="Education and competition awards since 2013. Open the interactive timeline." width="100%" />
+      <img src="./assets/timeline-medals-subtle-en-dark.svg" alt="Education, awards, and development projects since 2013. Open the interactive timeline." width="100%" />
     </picture>
   </a>
 </p>
 
 <details>
-<summary>Read the timeline and visit the schools</summary>
+<summary>Read the timeline and explore schools and projects</summary>
 
 **🏫 Education**
 
@@ -56,6 +56,12 @@ I enjoy working through logic puzzles, math problems, and programming challenges
 - **2025.11** &nbsp; National College Mathematics Competition, third prize
 - **2026.10** &nbsp; China Association for Educational Technology “AI+Education” Innovative Application Skills Competition, second prize
 - **2026.11** &nbsp; China Telecom Xingchen Cup College AI Operator Development Challenge, first prize
+
+**🛠️ Development projects**
+
+- **2026.12** &nbsp; [Developed Sunson Online Judge for Taizhou Sunson Middle School](https://github.com/serendipitylin0731/Sunson_Online_Judge)
+- **2026.12** &nbsp; [Developed the 2026 Canvas Yearly Report for Shanghai Jiao Tong University](https://github.com/serendipitylin0731/Canvas_Yearly_Report_2026)
+- **2026.12** &nbsp; [Built and manage the YunXi Gaming team website](https://github.com/serendipitylin0731/YunXi-Gaming)
 
 </details>
 
@@ -123,6 +129,16 @@ I enjoy working through logic puzzles, math problems, and programming challenges
       </a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/serendipitylin0731/Canvas_Yearly_Report_2026">
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/canvas-yearly-report-visual-light.svg" />
+          <img loading="lazy" src="./assets/projects/canvas-yearly-report-visual-dark.svg" width="49%" alt="" />
+        </picture><br /><strong>SJTU Canvas Yearly Report 2026</strong>
+      </a>
+    </td>
+  </tr>
 </table>
 </div>
 
@@ -132,11 +148,9 @@ I enjoy working through logic puzzles, math problems, and programming challenges
 
 | Project | Overview |
 | :---: | :--- |
-| 📊<br />**[SJTU Canvas Yearly Report](https://github.com/serendipitylin0731/Canvas_Yearly_Report)** | A seven-page offline report that takes students on a campus tour of their year on Canvas. It covers courses, assignments, and study time, with a personal avatar and an exportable keepsake card. |
-| 🐷<br />**[Zhu Le Ge Zhu](https://github.com/serendipitylin0731/yanglegeyang)** | An offline tile-matching game for Android with randomized layouts, saved progress, and customizable tiles. After each win, players can choose a sheep to add to their pasture. |
-| 📱<br />**[APK Preview](https://github.com/serendipitylin0731/apk_server)** | A VS Code extension that installs and runs APKs from local files or URLs. It sets up Android automatically and supports phone and tablet layouts, taps, drags, and navigation. |
 | 🧑‍🏫<br />**JOHN Class** | I’m a teaching assistant for [Programming and Data Structures](https://github.com/SJTUJohnClass) in Zhiyuan College’s 2026 JOHN Class. I oversee [Gitlite](https://github.com/SJTUJohnClass/gitlite), a hands-on Git project. My sessions cover [divide and conquer, sorting](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf), and [search algorithms](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx). |
 | 🗓️<br />**Academic scheduling** | I build and customize scheduling templates for schools. The code is not yet public. [Email me](mailto:serendipity_lin@sjtu.edu.cn) for details. |
+| 🚇<br />**[Midnight Trace](https://github.com/serendipitylin0731/Midnight_Trace)** | An asymmetric, turn-based strategy game set on city metro networks. One team makes contact and escapes while the other uses scans and shared intelligence to intercept them. Play story missions, face the computer, or take turns on one device. |
 
 <a id="extensions" name="user-content-extensions"></a>
 
@@ -154,6 +168,9 @@ An independently developed VS Code extension showing Codex quota for the five-ho
 
 **CP Tester · VS Code local judge extension** · [Linux](https://github.com/serendipitylin0731/CP_Tester_Linux) / [Windows](https://github.com/serendipitylin0731/CP_Tester_Windows)<br />
 I built this VS Code extension to test C, C++, and Python solutions locally. It supports manual test cases, batch imports of `.in` / `.out` files, and time and memory limits. Each result shows the verdict, runtime, and memory usage.
+
+**[APK Preview](https://github.com/serendipitylin0731/apk_server)**<br />
+A VS Code extension for previewing APKs from local files or URLs without the Android SDK, an emulator, or a device. Switch between phone and tablet layouts, interact with controls, inspect screens, and compare versions.
 
 </details>
 
@@ -203,6 +220,12 @@ I built this rail planner for the web and Android. Travelers can specify sets of
 
 **[Teacher Attendance and Salary Statistics Program](https://github.com/serendipitylin0731/Salary_Computing)**<br />
 A local Tkinter desktop tool for Taizhou Sunson Middle School that imports class attendance sheets in batches, checks session counts, flags data errors, and helps correct teacher names. It previews allowance totals after validation and exports an Excel salary sheet.
+
+**[SJTU Canvas Yearly Report 2026](https://github.com/serendipitylin0731/Canvas_Yearly_Report_2026)**<br />
+Students retrace their year of courses, assignments, and quizzes on a campus map, unlock an avatar, and design a keepsake card. Teachers revisit their year through four seasonal scenes. Both reports export as posters.
+
+**[Zhu Le Ge Zhu](https://github.com/serendipitylin0731/yanglegeyang)**<br />
+An offline tile-matching game for Android with three difficulty levels, randomized layouts, custom tile sets, and saved progress. After each win, players choose one of three piglets for their pasture and collection.
 
 > I occasionally release fixes and improvements for these extensions and apps.
 

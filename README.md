@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#user-content-about">关于我</a> &nbsp;·&nbsp; <a href="#user-content-journey">经历与获奖</a> &nbsp;·&nbsp; <a href="#user-content-projects">项目</a> &nbsp;·&nbsp; <a href="#user-content-beyond">代码之外</a> &nbsp;·&nbsp; <a href="#user-content-contact">联系我</a>
+  <a href="#user-content-about">关于我</a> &nbsp;·&nbsp; <a href="#user-content-journey">成长足迹</a> &nbsp;·&nbsp; <a href="#user-content-projects">项目</a> &nbsp;·&nbsp; <a href="#user-content-beyond">代码之外</a> &nbsp;·&nbsp; <a href="#user-content-contact">联系我</a>
 </p>
 
 <a id="about" name="user-content-about"></a>
@@ -27,19 +27,19 @@
 
 <a id="journey" name="user-content-journey"></a>
 
-## 02 🎓 学习经历与竞赛获奖
+## 02 🎓 成长足迹
 
 <p align="center">
   <a href="https://serendipitylin0731.github.io/#journey">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-medals-subtle-light.svg" />
-      <img src="./assets/timeline-medals-subtle-dark.svg" alt="2013 年至今的学校与竞赛获奖时间轴，点击进入可交互版" width="100%" />
+      <img src="./assets/timeline-medals-subtle-dark.svg" alt="2013 年至今的学习经历、竞赛获奖与开发实践，点击查看交互时间轴" width="100%" />
     </picture>
   </a>
 </p>
 
 <details>
-<summary>展开文字版时间轴与学校链接</summary>
+<summary>展开文字版时间轴与学校、项目链接</summary>
 
 **🏫 学习经历**
 
@@ -56,6 +56,12 @@
 - **2025.11** &nbsp; 全国大学生数学竞赛三等奖
 - **2026.10** &nbsp; 中国教育技术协会“AI+教育”创新应用技能大赛二等奖
 - **2026.11** &nbsp; 中国电信星辰杯高校AI算子开发挑战赛一等奖
+
+**🛠️ 开发实践**
+
+- **2026.12** &nbsp; [开发台州市书生中学在线评测平台（Sunson Online Judge）](https://github.com/serendipitylin0731/Sunson_Online_Judge)
+- **2026.12** &nbsp; [开发上海交通大学 2026 Canvas 年度学习报告](https://github.com/serendipitylin0731/Canvas_Yearly_Report_2026)
+- **2026.12** &nbsp; [开发并管理云曦车队主页](https://github.com/serendipitylin0731/YunXi-Gaming)
 
 </details>
 
@@ -123,6 +129,16 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/serendipitylin0731/Canvas_Yearly_Report_2026">
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/canvas-yearly-report-visual-light.svg" />
+          <img loading="lazy" src="./assets/projects/canvas-yearly-report-visual-dark.svg" width="49%" alt="" />
+        </picture><br /><strong>上海交通大学 2026 Canvas 年度学习报告</strong>
+      </a>
+    </td>
+  </tr>
 </table>
 </div>
 
@@ -132,11 +148,9 @@
 
 | 项目 | 简介 |
 | :---: | :--- |
-| 📊<br />**[一路向上](https://github.com/serendipitylin0731/Canvas_Yearly_Report)** | 将一年的 Canvas 学习记录整理成七页离线报告。学生可沿校园路线回顾课程、作业与学习时光，解锁年度形象并导出纪念卡。 |
-| 🐷<br />**[猪了个猪](https://github.com/serendipitylin0731/yanglegeyang)** | Android 离线叠牌三消游戏，支持随机牌阵、进度保存和自定义砖块搭配。通关后，玩家可为牧场挑选一只小羊。 |
-| 📱<br />**[APK&nbsp;Preview](https://github.com/serendipitylin0731/apk_server)** | 在 VS Code 中安装并运行来自本地文件或网址的 APK。插件自动配置 Android 环境，支持手机与平板布局切换，以及点击、拖动和导航操作。 |
 | 🧑‍🏫<br />**JOHN 班** | 担任致远学院 2026 级 [JOHN 班《程序设计与数据结构》](https://github.com/SJTUJohnClass)助教，负责轻量级 Git 教学项目 [Gitlite](https://github.com/SJTUJohnClass/gitlite)，讲解[分治算法与排序](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report-Divide%20and%20Conquer.pdf)、[搜索算法](https://github.com/serendipitylin0731/Documents/blob/main/Presentation/report_search-2026.pptx)。 |
 | 🗓️<br />**教务排课** | 为学校开发并定制教务排课系统模板。项目暂未开源，欢迎通过[邮件](mailto:serendipity_lin@sjtu.edu.cn)交流排课需求。 |
+| 🚇<br />**[零时暗线](https://github.com/serendipitylin0731/Midnight_Trace)** | 一款以城市地铁线网为棋盘的非对称回合制策略游戏。夜渡盟需完成联络并撤离，巡轨署则通过巡检和队友情报追踪拦截。支持剧情关卡、人机对战和同屏轮流对战。 |
 
 <a id="extensions" name="user-content-extensions"></a>
 
@@ -154,6 +168,9 @@
 
 **CP Tester · VS Code 算法测评插件** · [Linux](https://github.com/serendipitylin0731/CP_Tester_Linux) / [Windows](https://github.com/serendipitylin0731/CP_Tester_Windows)<br />
 独立开发的 VS Code 本地测评插件，支持 C、C++ 和 Python。可手动添加测试用例或批量导入 `.in` / `.out` 文件，设置时间与内存限制，并逐项查看测评结果、耗时和内存占用。
+
+**[APK Preview](https://github.com/serendipitylin0731/apk_server)**<br />
+在 VS Code 中直接预览本地或通过网址下载的 APK，无需 Android SDK、模拟器或真机。支持切换手机与平板布局、模拟点击与输入、检查界面并对比版本。
 
 </details>
 
@@ -203,6 +220,12 @@ QQ 飞车本地资料与赛事管理应用，整合地图和赛车图鉴、图�
 
 **[教师出勤与工资统计程序](https://github.com/serendipitylin0731/Salary_Computing)**<br />
 基于 Tkinter 的本地桌面工具，为书生中学批量导入班级坐班统计表。自动核对节数、标记异常数据并辅助修正教师姓名，校验后预览津贴明细并导出 Excel 工资表。
+
+**[上海交通大学 2026 Canvas 年度学习报告](https://github.com/serendipitylin0731/Canvas_Yearly_Report_2026)**<br />
+「一路向上」以校园路线串联一年的课程、作业与测验，学生可解锁年度形象并定制纪念卡。教师版以四季为线索回顾教学足迹。两版均支持导出年度海报。
+
+**[猪了个猪](https://github.com/serendipitylin0731/yanglegeyang)**<br />
+Android 离线叠牌三消游戏，提供三档难度、随机牌阵、自定义砖块搭配和进度保存。每次通关后，玩家可从三只随机出现的小猪中挑选一只带回牧场，逐步解锁图鉴。
 
 > 这些插件和软件会不定期更新，以修复已知问题、改进现有功能。
 
