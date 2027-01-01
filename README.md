@@ -61,7 +61,7 @@
 
 - **2026.12** &nbsp; [开发台州市书生中学在线评测平台（Sunson Online Judge）](https://github.com/serendipitylin0731/Sunson_Online_Judge)
 - **2026.12** &nbsp; [开发上海交通大学 2026 Canvas 年度学习报告](https://github.com/serendipitylin0731/Canvas_Yearly_Report_2026)
-- **2026.12** &nbsp; [开发并管理云曦车队主页](https://github.com/serendipitylin0731/YunXi-Gaming)
+- **2026.12** &nbsp; [开发并管理云曦车队主页](https://www.serendipity-lin.cn/weeks)
 
 </details>
 
@@ -77,7 +77,7 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/serendipitylin0731/YunXi-Gaming">
+      <a href="https://www.serendipity-lin.cn/weeks">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/yunxi-gaming-visual-light.svg" />
           <img loading="lazy" src="./assets/projects/yunxi-gaming-visual-dark.svg" width="100%" alt="" />
@@ -179,7 +179,7 @@
 <details>
 <summary><strong>🖥️ 软件</strong></summary>
 
-**[云曦车队 · YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming)**<br />
+**[云曦车队 · YunXi Gaming](https://www.serendipity-lin.cn/weeks)** · [GitHub](https://github.com/serendipitylin0731/YunXi-Gaming)<br />
 为 QQ 飞车手游车队设计的管理网站，支持队员编组、入队审核、赛道筛选与随机抽取。车队可发起周作业投票、查看排名、记录赛事比分并导出 PNG 战报。
 
 **[宠映工坊](https://github.com/serendipitylin0731/desktop_pet)**<br />
@@ -298,7 +298,7 @@ Android 离线叠牌三消游戏，提供三档难度、随机牌阵、自定义
 
 ### 🎮 游戏
 
-- **QQ 飞车** · UID `44758614` · iOS / QQ · [云曦车队](https://www.douyin.com/user/MS4wLjABAAAA5cQxzhgNTyrF6Nzu1o-rQjxXcQnFDkVfGVZofKXqukvKc4JqRauw4z-jXmtkR6JV)。多个赛季保持千分车神及以上段位，已集齐 T 系列和联赛系列赛车。参与车队入队考核和赛事组织，熟悉 S-联赛。
+- **QQ 飞车** · UID `44758614` · iOS / QQ · [云曦车队](https://www.serendipity-lin.cn/weeks)。多个赛季保持千分车神及以上段位，已集齐 T 系列和联赛系列赛车。参与车队入队考核和赛事组织，熟悉 S-联赛。
 
   - 👑 **个人王图** &nbsp; [流觞曲水](https://speedm.qq.com/zlkdatasys/data/maps/165.html)、[心渊](https://speedm.qq.com/zlkdatasys/data/maps/190.html)、[特洛伊环城](https://speedm.qq.com/zlkdatasys/data/maps/158.html)、[泰坦之巅](https://speedm.qq.com/zlkdatasys/data/maps/173.html)
   - 🗺️ **偏好地图** &nbsp; [火星基地](https://speedm.qq.com/zlkdatasys/data/maps/185.html)、[八闽山海](https://speedm.qq.com/zlkdatasys/data/maps/180.html)、[雪境裂渊](https://speedm.qq.com/zlkdatasys/data/maps/163.html)、[赤城红叶](https://speedm.qq.com/zlkdatasys/data/maps/153.html)、[一路向黔](https://speedm.qq.com/zlkdatasys/data/maps/118.html)、[踏雪寻春](https://speedm.qq.com/zlkdatasys/data/maps/205.html)、[秋名山](https://speedm.qq.com/zlkdatasys/data/maps/37.html)、[决战！雪山之巅](https://speedm.qq.com/zlkdatasys/data/maps/135.html)

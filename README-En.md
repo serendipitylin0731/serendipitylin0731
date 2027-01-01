@@ -61,7 +61,7 @@ I enjoy working through logic puzzles, math problems, and programming challenges
 
 - **2026.12** &nbsp; [Developed Sunson Online Judge for Taizhou Sunson Middle School](https://github.com/serendipitylin0731/Sunson_Online_Judge)
 - **2026.12** &nbsp; [Developed the 2026 Canvas Yearly Report for Shanghai Jiao Tong University](https://github.com/serendipitylin0731/Canvas_Yearly_Report_2026)
-- **2026.12** &nbsp; [Built and manage the YunXi Gaming team website](https://github.com/serendipitylin0731/YunXi-Gaming)
+- **2026.12** &nbsp; [Built and manage the YunXi Gaming team website](https://www.serendipity-lin.cn/weeks)
 
 </details>
 
@@ -77,7 +77,7 @@ I enjoy working through logic puzzles, math problems, and programming challenges
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/serendipitylin0731/YunXi-Gaming">
+      <a href="https://www.serendipity-lin.cn/weeks">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="./assets/projects/yunxi-gaming-visual-light.svg" />
           <img loading="lazy" src="./assets/projects/yunxi-gaming-visual-dark.svg" width="100%" alt="" />
@@ -179,7 +179,7 @@ A VS Code extension for previewing APKs from local files or URLs without the And
 <details>
 <summary><strong>🖥️ Software</strong></summary>
 
-**[YunXi Gaming](https://github.com/serendipitylin0731/YunXi-Gaming)**<br />
+**[YunXi Gaming](https://www.serendipity-lin.cn/weeks)** · [GitHub](https://github.com/serendipitylin0731/YunXi-Gaming)<br />
 A management site for QQ Speed Mobile teams. Organizers can manage rosters, review applications, filter and draw tracks, run weekly challenge polls, track rankings, score matches, and export PNG race reports.
 
 **[YingPet Studio](https://github.com/serendipitylin0731/desktop_pet)**<br />
@@ -298,7 +298,7 @@ Outside of programming, I enjoy racing games, board games, music, and sports.
 
 ### 🎮 Games
 
-- **QQ Speed** · UID `44758614` · iOS / QQ · [Yunxi team](https://www.douyin.com/user/MS4wLjABAAAA5cQxzhgNTyrF6Nzu1o-rQjxXcQnFDkVfGVZofKXqukvKc4JqRauw4z-jXmtkR6JV). I’ve held Racing God rank with over 1,000 points across multiple seasons. I help run team tryouts and races, and follow the S-League. My collection includes every T-series and league car.
+- **QQ Speed** · UID `44758614` · iOS / QQ · [Yunxi team](https://www.serendipity-lin.cn/weeks). I’ve held Racing God rank with over 1,000 points across multiple seasons. I help run team tryouts and races, and follow the S-League. My collection includes every T-series and league car.
 
   - 👑 **My strongest tracks** &nbsp; [Utopia](https://speedm.qq.com/zlkdatasys/data/maps/165.html) · [Soulrift](https://speedm.qq.com/zlkdatasys/data/maps/190.html) · [The Circular City of Troy](https://speedm.qq.com/zlkdatasys/data/maps/158.html) · [Titan’s Peak](https://speedm.qq.com/zlkdatasys/data/maps/173.html)
   - 🗺️ **Favorite tracks** &nbsp; [Mars Base](https://speedm.qq.com/zlkdatasys/data/maps/185.html) · [Mountains and Seas of Fujian](https://speedm.qq.com/zlkdatasys/data/maps/180.html) · [Snow Chasm](https://speedm.qq.com/zlkdatasys/data/maps/163.html) · [Crimson Leaves Town](https://speedm.qq.com/zlkdatasys/data/maps/153.html) · [All the way to Qian](https://speedm.qq.com/zlkdatasys/data/maps/118.html) · [Spring’s Footsteps](https://speedm.qq.com/zlkdatasys/data/maps/205.html) · [Scenic Hills](https://speedm.qq.com/zlkdatasys/data/maps/37.html) · [Decisive Battle! Top of Snow Mountain](https://speedm.qq.com/zlkdatasys/data/maps/135.html)
